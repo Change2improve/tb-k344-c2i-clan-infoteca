@@ -28,6 +28,10 @@ in-game chat:
 All C2i members must know and follow the Kingdom 344
 Rules of Engagement (RoE).
 
+Please read:
+
+- [K344 Rules of Engagement (RoE)](../../kingdom/roe/)
+
 Please read the following read-only in-game chat:
 
 - ROE/344

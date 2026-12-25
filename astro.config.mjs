@@ -57,9 +57,13 @@ export default defineConfig({
         },
         {
           label: 'Kingdom 344',
-          translations: { es: 'Reino 344' },
+          translations: {
+            es: 'Reino 344',
+          },
           items: [
             { slug: 'kingdom/roe' },
+            { slug: 'kingdom/compensation' },
+            { slug: 'kingdom/ukp' },
           ],
         },
         {

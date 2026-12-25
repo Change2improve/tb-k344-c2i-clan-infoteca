@@ -16,7 +16,8 @@ These rules are also available in the read-only in-game chat
 
 ## 1. Follow the K344 RoE
 
-**1.1** All C2i members must know and follow the K344 RoE.
+**1.1** All C2i members must know and follow the
+[K344 RoE](../../kingdom/roe/).
 
 **1.2** All members must complete the C2i RoE Certification.
 To take the exam, contact any C2i Superior.

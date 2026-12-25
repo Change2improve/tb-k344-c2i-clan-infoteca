@@ -28,6 +28,10 @@ de solo lectura dentro del juego:
 Todos los miembros de C2i deben conocer y cumplir las reglas
 de enfrentamiento (RoE) del reino 344.
 
+Por favor, lee:
+
+- [Reglas de enfrentamiento (RoE) K344](../../kingdom/roe/)
+
 Por favor, lee el siguiente chat de solo lectura dentro del juego:
 
 - ROE/344

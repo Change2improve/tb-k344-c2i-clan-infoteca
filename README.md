@@ -22,6 +22,8 @@ for the C2i Clan in Total Battle Kingdom 344.
 - Welcome to C2i
 - C2i Clan Rules
 - K344 Rules of Engagement (RoE)
+- K344 Compensation Table (Guidelines)
+- United Kingdom Pact (UKP)
 - Citadels Guide
 - Captains Guide
 - Crypts Guide

@@ -16,8 +16,8 @@ lectura **\*C2i Rules** dentro del juego.
 
 ## 1. Cumplir las RoE del reino K344
 
-**1.1** Todos los miembros de C2i deben conocer y cumplir
-las RoE del reino K344.
+**1.1** Todos los miembros de C2i deben conocer y cumplir las
+[RoE del reino K344](../../kingdom/roe/).
 
 **1.2** Todos los miembros deben completar la certificación
 RoE de C2i. Para realizar el examen, ponte en contacto
