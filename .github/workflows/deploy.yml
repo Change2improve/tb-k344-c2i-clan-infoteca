@@ -15,8 +15,29 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  test:
+    name: Test Infoteca
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24.24.0'
+          package-manager-cache: false
+
+      - name: Run automated tests
+        run: npm test
+
   build:
     name: Build Infoteca
+    needs: test
     runs-on: ubuntu-latest
 
     steps:
