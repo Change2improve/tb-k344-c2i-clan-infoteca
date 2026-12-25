@@ -1,7 +1,7 @@
-
 # ⚔️ Total Battle K344 - C2i Clan Infoteca
 
-A community-driven knowledge base, guides, rules and tools for the C2i Clan in Total Battle Kingdom 344.
+A community-driven knowledge base, guides, rules and tools
+for the C2i Clan in Total Battle Kingdom 344.
 
 ## 🌐 Website
 
@@ -19,6 +19,7 @@ A community-driven knowledge base, guides, rules and tools for the C2i Clan in T
 
 ## 📚 Knowledge Base
 
+- Welcome to C2i
 - C2i Clan Rules
 - K344 Rules of Engagement (RoE)
 - Citadels Guide
@@ -52,24 +53,36 @@ Planned tools include:
 
 ## 🚀 Project Status
 
-This project is currently under initial development.
+The first public version (v0.1.0) was released on December 25, 2026.
 
-The first version will focus on public documentation and knowledge sharing.
+The website is operational and public documentation is being
+progressively incorporated.
 
-Interactive tools, a private clan members area and authorized game data integrations may be evaluated in future versions.
+Website updates are automatically built and deployed through
+GitHub Actions and GitHub Pages.
+
+The current development phase focuses on public documentation,
+game guides, knowledge sharing and interactive tools.
+
+A private clan members area and authorized game data integrations
+may be evaluated in future versions.
 
 ## 🤝 Contributions
 
-Suggestions, corrections and contributions from C2i Clan members and the Total Battle community are welcome.
+Suggestions, corrections and contributions from C2i Clan members
+and the Total Battle community are welcome.
 
 ## 📄 License
 
-Original software developed as part of this project is licensed under the MIT License.
+Original software developed as part of this project is licensed
+under the MIT License.
 
-Third-party content, game assets, trademarks and externally sourced rules remain subject to their respective rights and permissions.
+Third-party content, game assets, trademarks and externally sourced
+rules remain subject to their respective rights and permissions.
 
 ## ⚠️ Disclaimer
 
 This is an independent, unofficial community project.
 
-It is not affiliated with, endorsed by or sponsored by Total Battle or Scorewarrior.
+It is not affiliated with, endorsed by or sponsored by
+Total Battle or Scorewarrior.

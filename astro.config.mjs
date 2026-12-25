@@ -47,8 +47,11 @@ export default defineConfig({
       sidebar: [
         {
           label: 'C2i Clan',
-          translations: { es: 'Clan C2i' },
+          translations: {
+            es: 'Clan C2i',
+          },
           items: [
+            { slug: 'clan/welcome' },
             { slug: 'clan/rules' },
           ],
         },
