@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "rulesetId": "k344-compensation",
+  "kingdom": 344,
+  "source": {
+    "compensationChat": "K344_COMPENSATION",
+    "roeChat": "ROE/344",
+    "compensationSection": "7.1",
+    "courtFeeSection": "7.5"
+  },
+  "settings": {
+    "reportLanguage": "en",
+    "reportMaxCharacters": 900,
+    "quantityMultipliers": {
+      "K": 1000,
+      "M": 1000000,
+      "B": 1000000000
+    },
+    "courtFee": {
+      "enabledByDefault": false,
+      "percent": 10,
+      "base": "silverCompensation",
+      "rounding": "nearestInteger"
+    }
+  },
+  "rates": {
+    "hero": {
+      "silverPerLevel": 1200
+    },
+    "captain": {
+      "silverPerLevel": 1200
+    },
+    "guards": {
+      "silverPerUnitByLevel": {
+        "1": 80,
+        "2": 160,
+        "3": 240,
+        "4": 320,
+        "5": 400,
+        "6": 480,
+        "7": 560,
+        "8": 640,
+        "9": 720
+      }
+    },
+    "specialists": {
+      "silverPerUnitByLevel": {
+        "1": 80,
+        "2": 160,
+        "3": 240,
+        "4": 320,
+        "5": 400,
+        "6": 480,
+        "7": 560,
+        "8": 640,
+        "9": 720
+      }
+    },
+    "monsters": {
+      "silverPerUnitByLevel": {
+        "3": 2600,
+        "4": 4800,
+        "5": 7040,
+        "6": 9320,
+        "7": 11640,
+        "8": 14000,
+        "9": 16400
+      }
+    },
+    "siegeEngines": {
+      "silverPerUnit": 400
+    },
+    "mercenaries": {
+      "silverPerUnit": 400
+    },
+    "portals": {
+      "silverPerUnit": 2000000
+    },
+    "gold": {
+      "silverPerUnit": 2000,
+      "calculationMethod": "proportional"
+    },
+    "tar": {
+      "silverPerUnit": 2000,
+      "calculationMethod": "proportional"
+    },
+    "resources": {
+      "returnInFull": true,
+      "types": ["wood", "stone", "iron", "food", "silver"]
+    },
+    "clanForts": {
+      "publishedOptions": {
+        "silver": {
+          "amountPerUnit": 100000000
+        },
+        "resources": {
+          "amountPerUnit": 30000000,
+          "types": ["wood", "stone", "iron", "food"],
+          "allocation": "unspecified"
+        }
+      },
+      "infotecaOverride": null
+    },
+    "clanCapital": {
+      "silverPerUnit": 500000000
+    },
+    "otherClanBuildings": {
+      "silverPerUnit": 3000000
+    }
+  }
+}
