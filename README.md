@@ -3,6 +3,11 @@
 
 A community-driven knowledge base, guides, rules and tools for the C2i Clan in Total Battle Kingdom 344.
 
+## 🌐 Website
+
+- [English](https://change2improve.github.io/tb-k344-c2i-clan-infoteca/)
+- [Español](https://change2improve.github.io/tb-k344-c2i-clan-infoteca/es/)
+
 ## 🎯 Project Objectives
 
 - Centralize and organize clan knowledge.
