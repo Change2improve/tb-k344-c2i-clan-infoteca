@@ -1,0 +1,15 @@
+/* C2i Clan Infoteca - Custom theme */
+
+/* Dark theme */
+:root {
+  --sl-color-accent-low: #392909;
+  --sl-color-accent: #d8b15c;
+  --sl-color-accent-high: #ffe8ad;
+}
+
+/* Light theme */
+:root[data-theme='light'] {
+  --sl-color-accent-low: #f7e8c6;
+  --sl-color-accent: #805400;
+  --sl-color-accent-high: #4c2b00;
+}
