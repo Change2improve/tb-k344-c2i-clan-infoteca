@@ -26,7 +26,7 @@ de las RoE. Las solicitudes de compensación deben ser razonables.
 | Héroe y capitanes | 1.200 de plata por nivel del héroe o capitán |
 | Portales | 2M de plata |
 | Recursos | Devolución íntegra |
-| Oro y alquitrán | 1k = 2M de plata |
+| Oro y aceite | 1k = 2M de plata |
 | Máquinas de asedio | 400 de plata por pérdida |
 | Mercenarios | 400 de plata por pérdida |
 | Fuertes de clan | 30M de recursos o 100M de plata |

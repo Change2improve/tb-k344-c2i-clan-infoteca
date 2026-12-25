@@ -41,7 +41,7 @@ actividades del juego y comienzan nuevos ciclos de eventos.
 
 **Casilla de recursos:** Incluye, entre otros, aserraderos (madera), minas
 de hierro, canteras (piedra), granjas (comida), aldeas (plata), minas de
-oro y montículos de dragón (oro), y manantiales (alquitrán).
+oro y montículos de dragón (oro), y manantiales (aceite).
 
 Las criptas, arenas y monstruos no se consideran casillas de recursos.
 

@@ -1,0 +1,167 @@
+---
+interface Props {
+  lang?: "en" | "es";
+}
+const { lang = "en" } = Astro.props;
+---
+<div class="roe-tool not-content" data-roe-calculator data-lang={lang}>
+  <noscript>
+    {lang === "es"
+      ? "Activa JavaScript para utilizar la calculadora."
+      : "Enable JavaScript to use the calculator."}
+  </noscript>
+</div>
+
+<script>
+  import rules from "../../data/k344/compensation.json";
+  import { mountRoeCalculator } from "../../lib/calculators/roe-calculator-ui";
+
+  function mountAll() {
+    document.querySelectorAll<HTMLElement>("[data-roe-calculator]").forEach(
+      (root) => mountRoeCalculator(root, rules)
+    );
+  }
+  mountAll();
+  document.addEventListener("astro:page-load", mountAll);
+</script>
+
+<style is:global>
+  .roe-tool {
+    --roe-border: var(--sl-color-gray-5, #aaa);
+    --roe-panel: var(--sl-color-bg, #fff);
+    --roe-inset: var(--sl-color-bg-sidebar, #f3f4f6);
+    --roe-ink: var(--sl-color-text, #222);
+    --roe-muted: var(--sl-color-gray-2, #555);
+    --roe-accent: var(--sl-color-text-accent, #8a5a00);
+    --roe-action: #805000;
+    --roe-action-ink: #fff;
+    display: grid;
+    gap: 1rem;
+    color: var(--roe-ink);
+    font-size: 0.95rem;
+    line-height: 1.5;
+    min-width: 0;
+    max-width: 100%;
+  }
+  .roe-tool *, .roe-tool *::before, .roe-tool *::after { box-sizing: border-box; }
+  .roe-tool [hidden] { display: none !important; }
+  .roe-tool :is(h2,h3,p,dl,dd,ul,li) { margin: 0; padding: 0; }
+  .roe-tool .roe-card {
+    display: grid;
+    gap: 0.9rem;
+    min-width: 0;
+    padding: clamp(0.85rem, 3vw, 1.25rem);
+    border: 1px solid var(--roe-border);
+    border-radius: 0.7rem;
+    background: var(--roe-panel);
+  }
+  .roe-tool h2 { font-size: 1.18rem; font-weight: 650; color: var(--sl-color-white, inherit); }
+  .roe-tool h3 { font-size: 1rem; font-weight: 650; }
+  .roe-tool .roe-muted, .roe-tool small { color: var(--roe-muted); font-weight: 400; font-size: 0.85em; }
+  .roe-tool .roe-fields { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.85rem; }
+  .roe-tool label { display: grid; gap: 0.35rem; min-width: 0; font-weight: 550; }
+  .roe-tool :is(input:not([type=checkbox]), select, textarea) {
+    display: block;
+    font: inherit;
+    color: var(--roe-ink);
+    background-color: var(--roe-panel);
+    border: 1px solid var(--roe-border);
+    border-radius: 0.38rem;
+    width: 100%;
+    max-width: 100%;
+    min-height: 44px;
+    min-width: 0;
+    padding: 0.58rem 0.72rem;
+    font-size: 1rem;
+    line-height: 1.4;
+    margin: 0;
+  }
+  .roe-tool select { cursor: pointer; }
+  .roe-tool textarea { resize: vertical; font-family: var(--sl-font-mono, monospace); font-size: 0.9rem; }
+  .roe-tool :is(input,select,textarea,button):focus-visible {
+    outline: 2px solid var(--roe-accent);
+    outline-offset: 3px;
+  }
+  .roe-tool .roe-preview {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+    background: var(--roe-inset);
+    border: 1px solid var(--roe-border);
+    border-radius: 0.45rem;
+    padding: 0.75rem;
+  }
+  .roe-tool .roe-preview strong { display: block; overflow-wrap: anywhere; }
+  .roe-tool button {
+    appearance: none;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 650;
+    line-height: 1.3;
+    min-height: 44px;
+    min-width: 44px;
+    border-radius: 0.4rem;
+    border: 1px solid transparent;
+    padding: 0.55rem 0.8rem;
+  }
+  .roe-tool .roe-primary { color: var(--roe-action-ink); background: var(--roe-action); }
+  .roe-tool .roe-primary:hover { background: #663e00; }
+  .roe-tool .roe-secondary { color: var(--roe-ink); background: var(--roe-panel); border-color: var(--roe-border); }
+  .roe-tool .roe-secondary:hover { background: var(--roe-inset); }
+  .roe-tool .roe-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .roe-tool .roe-actions > button:first-child { flex: 1 1 10rem; }
+  .roe-tool .roe-list { list-style: none; display: grid; gap: 0.55rem; }
+  .roe-tool .roe-list:empty { display: none; }
+  .roe-tool .roe-list li {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.5rem;
+    padding: 0.75rem;
+    border: 1px solid var(--roe-border);
+    border-radius: 0.45rem;
+  }
+  .roe-tool .roe-list small { display: block; }
+  .roe-tool .roe-line-amount { color: var(--roe-accent); overflow-wrap: anywhere; }
+  .roe-tool .roe-row-actions { display: flex; gap: 0.45rem; flex-wrap: wrap; }
+  .roe-tool .roe-row-actions button { flex: 1 1 5rem; font-size: 0.88rem; }
+  .roe-tool .roe-count { color: var(--roe-muted); font-size: 0.85em; font-weight: 450; margin-inline-start: 0.3rem; }
+  .roe-tool .roe-check { display: flex; align-items: flex-start; gap: 0.7rem; cursor: pointer; padding: 0.45rem 0; }
+  .roe-tool .roe-check input { flex: 0 0 auto; width: 1.25rem; height: 1.25rem; margin-top: 0.15rem; accent-color: var(--roe-action); }
+  .roe-tool .roe-check small { display: block; }
+  .roe-tool .roe-totals { display: grid; gap: 0.4rem; }
+  .roe-tool .roe-totals > div { display: flex; justify-content: space-between; align-items: baseline; gap: 0.6rem; flex-wrap: wrap; }
+  .roe-tool .roe-totals dt { flex: 1 1 10rem; }
+  .roe-tool .roe-totals dd { font-weight: 650; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+  .roe-tool .roe-grand {
+    background: var(--roe-inset);
+    border: 1px solid var(--roe-border);
+    border-radius: 0.45rem;
+    padding: 0.8rem;
+    margin-block: 0.4rem;
+  }
+  .roe-tool .roe-grand dd { color: var(--roe-accent); font-size: 1.5rem; line-height: 1.2; }
+  .roe-tool .roe-notice { border-inline-start: 3px solid var(--roe-accent); padding: 0.55rem 0.75rem; background: var(--roe-inset); }
+  .roe-tool .roe-error { border-inline-start: 3px solid #d24f39; color: var(--roe-ink); background: var(--roe-inset); padding: 0.5rem 0.65rem; }
+  .roe-tool .roe-messages, .roe-tool .roe-message { display: grid; gap: 0.65rem; min-width: 0; }
+  .roe-tool .roe-messages:empty { display: none; }
+  .roe-tool .roe-message { border: 1px solid var(--roe-border); border-radius: 0.45rem; padding: 0.7rem; }
+  .roe-tool .roe-message-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.3rem; }
+  .roe-tool .roe-copy-feedback:empty { display: none; }
+  .roe-tool .roe-copy-feedback { color: var(--roe-accent); font-size: 0.88rem; }
+  .roe-tool .roe-reset { justify-self: start; }
+  .roe-tool .roe-live:empty { display: none; }
+  .roe-tool .roe-live {
+    position: absolute;
+    width: 1px; height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  @media (min-width: 540px) {
+    .roe-tool .roe-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .roe-tool .roe-list li { grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr); align-items: center; }
+    .roe-tool .roe-line-amount { text-align: end; }
+    .roe-tool .roe-row-actions { grid-column: 1 / -1; justify-content: flex-end; }
+    .roe-tool .roe-row-actions button { flex: 0 1 auto; }
+  }
+</style>
