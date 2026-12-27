@@ -3,6 +3,7 @@ export const LOCALES = {
   en: { intl: 'en-US', prefix: '' },
   es: { intl: 'es-ES', prefix: '/es' },
   pt: { intl: 'pt-BR', prefix: '/pt' },
+  fr: { intl: 'fr-FR', prefix: '/fr' },
 } as const;
 
 export type Lang = keyof typeof LOCALES;

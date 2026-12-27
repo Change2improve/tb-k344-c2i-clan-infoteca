@@ -32,6 +32,13 @@ const LABELS = {
     portals:"Portais", gold:"Ouro", tar:"Óleo", resources:"Recursos", clanForts:"Fortes do clã",
     clanCapital:"Capital do clã", otherClanBuildings:"Outros edifícios do clã",
     wood:"Madeira", stone:"Pedra", iron:"Ferro", food:"Comida", silver:"Prata"
+  },
+  fr: {
+    hero:"Héros", captain:"Capitaine", guards:"Gardes", specialists:"Spécialistes",
+    monsters:"Monstres", siegeEngines:"Engins de siège", mercenaries:"Mercenaires",
+    portals:"Portails", gold:"Or", tar:"Huile", resources:"Ressources", clanForts:"Forts du clan",
+    clanCapital:"Capitale du clan", otherClanBuildings:"Autres bâtiments du clan",
+    wood:"Bois", stone:"Pierre", iron:"Fer", food:"Nourriture", silver:"Argent"
   }
 } as const;
 const TEXT = {
@@ -112,6 +119,32 @@ const TEXT = {
     limitHelp:"As mensagens são divididas automaticamente de acordo com o limite do chat.",
     noReturns:"Não há recursos adicionais a devolver.", qty:"Qtd.", at:"a", totalLabel:"Total",
     overflow:"O total é grande demais. Reduza as quantidades."
+  },
+  fr: {
+    parties:"Joueurs", optional:"(facultatif)", affected:"Joueur lésé", responsible:"Joueur responsable",
+    name:"Nom du joueur", losses:"Ajouter une perte", editLoss:"Modifier une perte", kind:"Type de perte", level:"Niveau",
+    resource:"Ressource", mode:"Mode de compensation", quantity:"Quantité perdue",
+    quantityHint:"Unités entières, par ex. 250, 25K ou 1,5M.", unit:"Compensation unitaire",
+    subtotal:"Sous-total", add:"Ajouter la perte", save:"Enregistrer les modifications", cancel:"Annuler",
+    invalidQuantity:"Saisissez une quantité entière positive avec des chiffres ou K, M, B.",
+    invalidLevel:"Saisissez un niveau entier positif.", invalid:"Vérifiez les valeurs. Le montant est peut-être trop élevé.",
+    list:"Pertes enregistrées", empty:"Aucune perte ajoutée.", edit:"Modifier", remove:"Supprimer",
+    silver:"argent", resources:"ressources", resourceReturn:"Restitution intégrale",
+    fortNote:"Le tableau publié ne précise pas comment les 30M de ressources sont répartis.",
+    fortUnspecified:"Ressources des forts (répartition non précisée)",
+    totals:"Récapitulatif des compensations", silverComp:"Compensation en argent", fee:"Frais de justice",
+    includeFee:"Inclure les frais de justice", feeHint:"Uniquement lorsque la règle 7.5 s’applique.",
+    total:"Total en argent (compensation + frais)", returns:"Ressources à restituer séparément",
+    report:"Rapport à partager", reportHint:"Le rapport est généré en anglais pour le chat du jeu.",
+    reportEmpty:"Ajoutez au moins une perte pour générer un rapport.", characters:"caractères", part:"Message", parts:"Messages",
+    of:"sur", copy:"Copier le message", copied:"Copié dans le presse-papiers.",
+    copyFailed:"La copie automatique a échoué. Le texte est sélectionné ; copiez-le manuellement.",
+    reset:"Réinitialiser le calculateur", confirm:"Effacer toutes les pertes, les noms des joueurs et l’option des frais de justice ?",
+    added:"Perte ajoutée.", saved:"Perte modifiée.", removed:"Perte supprimée.", cleared:"Calculateur réinitialisé.",
+    noReport:"Aucun rapport disponible. Vérifiez les données saisies.", choose:"Sélectionnez une ressource",
+    limitHelp:"Les messages sont automatiquement fractionnés selon la limite du chat.",
+    noReturns:"Aucune ressource supplémentaire à restituer.", qty:"Qté", at:"à", totalLabel:"Total",
+    overflow:"Le total est trop élevé. Réduisez les quantités."
   }
 } as const;
 
