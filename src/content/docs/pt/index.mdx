@@ -1,0 +1,48 @@
+---
+title: C2i Clan Infoteca
+description: Base de conhecimento, guias, regras e ferramentas do clã C2i no reino 344 de Total Battle.
+template: splash
+hero:
+  tagline: >-
+    Bem-vindo à Infoteca C2i, a plataforma de conhecimento e ferramentas do
+    clã C2i no reino 344 de Total Battle. Descubra as regras do clã, os acordos
+    do reino, os guias do jogo, as calculadoras interativas e as ferramentas
+    desenvolvidas para aprender, melhorar e crescer juntos.
+  image:
+    file: ../../../assets/clan-emblem.png
+    alt: Emblema do clã C2i
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+import InfotecaStatus from '../../../components/InfotecaStatus.astro';
+
+<InfotecaStatus lang="pt" />
+
+<CardGrid>
+  <LinkCard
+    title="Clã C2i"
+    description="Boas-vindas, regras e diretrizes do clã."
+    href="./clan/welcome/"
+  />
+  <LinkCard
+    title="Reino 344"
+    description="Regras de combate (RoE) e Pacto entre reinos (UKP)."
+    href="./kingdom/roe/"
+  />
+  <LinkCard
+    title="Guias do jogo"
+    description="Cidadelas, capitães, criptas e estratégias do jogo."
+    href="./guides/citadels/"
+  />
+  <LinkCard
+    title="Ferramentas e calculadoras"
+    description="Calculadora de compensações e futuras ferramentas do jogo."
+    href="./tools/roe-calculator/"
+  />
+</CardGrid>
+
+## Change 2 Improve
+
+Aprender. Compartilhar. Melhorar. Juntos.
+
+A Infoteca é um projeto comunitário em desenvolvimento.

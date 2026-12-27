@@ -1,14 +1,19 @@
 ---
+import type { Lang } from "../../lib/i18n";
+
 interface Props {
-  lang?: "en" | "es";
+  lang?: Lang;
 }
 const { lang = "en" } = Astro.props;
+const noScript = {
+  en: "Enable JavaScript to use the calculator.",
+  es: "Activa JavaScript para utilizar la calculadora.",
+  pt: "Ative o JavaScript para utilizar a calculadora.",
+} satisfies Record<Lang, string>;
 ---
 <div class="roe-tool not-content" data-roe-calculator data-lang={lang}>
   <noscript>
-    {lang === "es"
-      ? "Activa JavaScript para utilizar la calculadora."
-      : "Enable JavaScript to use the calculator."}
+    {noScript[lang]}
   </noscript>
 </div>
 

@@ -4,7 +4,7 @@ import {
 } from "./roe-compensation";
 import type { LossInput, Resource, Ruleset } from "./roe-compensation";
 
-type Lang = "en" | "es";
+import { LOCALES, resolveLanguage } from "../i18n";
 type Kind = LossInput["kind"];
 const KINDS: Kind[] = [
   "hero", "captain", "guards", "specialists", "monsters", "siegeEngines",
@@ -25,6 +25,13 @@ const LABELS = {
     portals:"Portales", gold:"Oro", tar:"Aceite", resources:"Recursos", clanForts:"Fuertes del clan",
     clanCapital:"Capital del clan", otherClanBuildings:"Otros edificios del clan",
     wood:"Madera", stone:"Piedra", iron:"Hierro", food:"Comida", silver:"Plata"
+  },
+  pt: {
+    hero:"Herói", captain:"Capitão", guards:"Guardas", specialists:"Especialistas",
+    monsters:"Monstros", siegeEngines:"Máquinas de cerco", mercenaries:"Mercenários",
+    portals:"Portais", gold:"Ouro", tar:"Óleo", resources:"Recursos", clanForts:"Fortes do clã",
+    clanCapital:"Capital do clã", otherClanBuildings:"Outros edifícios do clã",
+    wood:"Madeira", stone:"Pedra", iron:"Ferro", food:"Comida", silver:"Prata"
   }
 } as const;
 const TEXT = {
@@ -44,7 +51,7 @@ const TEXT = {
     includeFee:"Include court fee", feeHint:"Only when applicable under RoE 7.5.",
     total:"Total silver (compensation + fees)", returns:"Resources to return separately",
     report:"Report to share", reportHint:"The report is generated in English for the in-game chat.",
-    reportEmpty:"Add at least one loss to generate a report.", characters:"characters", part:"Message",
+    reportEmpty:"Add at least one loss to generate a report.", characters:"characters", part:"Message", parts:"Messages",
     of:"of", copy:"Copy message", copied:"Copied to clipboard.",
     copyFailed:"Automatic copy failed. The text is selected; copy it manually.",
     reset:"Reset calculator", confirm:"Clear all losses, player names and the court fee option?",
@@ -70,7 +77,7 @@ const TEXT = {
     includeFee:"Incluir tasa judicial", feeHint:"Solo cuando corresponda según la regla 7.5.",
     total:"Total plata (compensación + tasas)", returns:"Recursos a devolver por separado",
     report:"Informe para compartir", reportHint:"El informe se genera en inglés para el chat del juego.",
-    reportEmpty:"Añade al menos una pérdida para generar el informe.", characters:"caracteres", part:"Mensaje",
+    reportEmpty:"Añade al menos una pérdida para generar el informe.", characters:"caracteres", part:"Mensaje", parts:"Mensajes",
     of:"de", copy:"Copiar mensaje", copied:"Copiado al portapapeles.",
     copyFailed:"No se pudo copiar automáticamente. El texto está seleccionado; cópialo manualmente.",
     reset:"Reiniciar calculadora", confirm:"¿Eliminar las pérdidas, los nombres y la opción de tasa judicial?",
@@ -79,15 +86,41 @@ const TEXT = {
     limitHelp:"Los mensajes se dividen automáticamente según el límite del chat.",
     noReturns:"No hay recursos adicionales que devolver.", qty:"Cant.", at:"a", totalLabel:"Total",
     overflow:"El total es demasiado grande. Reduce las cantidades."
+  },
+  pt: {
+    parties:"Jogadores", optional:"(opcional)", affected:"Jogador afetado", responsible:"Jogador responsável",
+    name:"Nome do jogador", losses:"Adicionar perda", editLoss:"Editar perda", kind:"Tipo de perda", level:"Nível",
+    resource:"Recurso", mode:"Modalidade de compensação", quantity:"Quantidade perdida",
+    quantityHint:"Unidades inteiras, por exemplo, 250, 25K ou 1,5M.", unit:"Compensação unitária",
+    subtotal:"Subtotal", add:"Adicionar perda", save:"Salvar alterações", cancel:"Cancelar",
+    invalidQuantity:"Insira uma quantidade inteira positiva usando números ou K, M, B.",
+    invalidLevel:"Insira um nível inteiro positivo.", invalid:"Verifique os valores. O valor pode ser grande demais.",
+    list:"Perdas registradas", empty:"Nenhuma perda adicionada.", edit:"Editar", remove:"Remover",
+    silver:"prata", resources:"recursos", resourceReturn:"Devolução integral",
+    fortNote:"A tabela publicada não especifica como os 30M de recursos são distribuídos.",
+    fortUnspecified:"Recursos de fortes (distribuição não especificada)",
+    totals:"Resumo da compensação", silverComp:"Compensação em prata", fee:"Taxa judicial",
+    includeFee:"Incluir taxa judicial", feeHint:"Somente quando aplicável de acordo com a regra 7.5.",
+    total:"Total em prata (compensação + taxas)", returns:"Recursos a devolver separadamente",
+    report:"Relatório para compartilhar", reportHint:"O relatório é gerado em inglês para o chat do jogo.",
+    reportEmpty:"Adicione pelo menos uma perda para gerar um relatório.", characters:"caracteres", part:"Mensagem", parts:"Mensagens",
+    of:"de", copy:"Copiar mensagem", copied:"Copiado para a área de transferência.",
+    copyFailed:"Não foi possível copiar automaticamente. O texto foi selecionado; copie-o manualmente.",
+    reset:"Reiniciar calculadora", confirm:"Limpar todas as perdas, os nomes dos jogadores e a opção de taxa judicial?",
+    added:"Perda adicionada.", saved:"Perda atualizada.", removed:"Perda removida.", cleared:"Calculadora reiniciada.",
+    noReport:"Nenhum relatório disponível. Verifique os dados.", choose:"Selecione um recurso",
+    limitHelp:"As mensagens são divididas automaticamente de acordo com o limite do chat.",
+    noReturns:"Não há recursos adicionais a devolver.", qty:"Qtd.", at:"a", totalLabel:"Total",
+    overflow:"O total é grande demais. Reduza as quantidades."
   }
 } as const;
 
 export function mountRoeCalculator(root: HTMLElement, rules: Ruleset): void {
   if (root.dataset.mounted === "true") return;
   root.dataset.mounted = "true";
-  const lang: Lang = root.dataset.lang === "es" ? "es" : "en";
+  const lang = resolveLanguage(root.dataset.lang);
   const t = TEXT[lang], labels = LABELS[lang];
-  const format = new Intl.NumberFormat(lang === "es" ? "es-ES" : "en-US",
+  const format = new Intl.NumberFormat(LOCALES[lang].intl,
     { maximumFractionDigits: 0, useGrouping: "always" });
   const n = (value: number) => format.format(value);
   let losses: LossInput[] = [];
@@ -339,8 +372,7 @@ export function mountRoeCalculator(root: HTMLElement, rules: Ruleset): void {
       });
       el("report-count").hidden = false;
       el("report-count").textContent = n(report.characterCount) + " " + t.characters +
-        " · " + report.messages.length + " " + t.part.toLowerCase() +
-        (report.messages.length === 1 ? "" : "s");
+        " · " + report.messages.length + " " + (report.messages.length === 1 ? t.part : t.parts).toLowerCase();
       report.messages.forEach((text, index) => {
         const block = document.createElement("div"); block.className = "roe-message";
         const head = document.createElement("div"); head.className = "roe-message-head";
