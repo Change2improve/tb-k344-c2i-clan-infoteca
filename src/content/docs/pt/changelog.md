@@ -5,6 +5,18 @@ description: Consulte as novidades e o histórico de versões da Infoteca C2i.
 
 Descubra as novidades da Infoteca, incluindo alterações na documentação do clã e do reino, novas ferramentas e melhorias no site. As atualizações são apresentadas da mais recente à mais antiga.
 
+## Versão 0.3.0 — 27 de dezembro de 2026
+
+### Internacionalização
+
+- Inclusão do português e do francês, além dos idiomas existentes, inglês e espanhol.
+- Tradução da página inicial, da navegação, de toda a documentação disponível, dos guias do jogo e do histórico de alterações para os dois novos idiomas.
+- Tradução completa da interface da calculadora de compensações RoE, incluindo textos, ajuda, resultados e mensagens de erro. Os relatórios para o chat do jogo continuam em inglês.
+- Adaptação das informações de versão, datas de publicação e formatos numéricos a cada idioma.
+- Centralização da configuração de idiomas compartilhada para facilitar futuras inclusões.
+
+A Infoteca está agora disponível em quatro idiomas: inglês, espanhol, português e francês.
+
 ## 27 de dezembro de 2026 — Atualização da documentação e do site
 
 ### Reino 344

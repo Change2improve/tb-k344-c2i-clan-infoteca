@@ -5,6 +5,18 @@ description: Discover the latest updates and release history of C2i Clan Infotec
 
 Discover what is new in Infoteca, including changes to clan and kingdom documentation, new tools and improvements to the website. Updates are listed from newest to oldest.
 
+## Version 0.3.0 — December 27, 2026
+
+### Internationalization
+
+- Added Portuguese and French, alongside the existing English and Spanish.
+- Translated the home page, navigation, all available documentation, game guides and changelog into both new languages.
+- Localized the full RoE compensation calculator interface, including labels, help, results and error messages. Reports for the in-game chat remain in English.
+- Localized version information, release dates and number formats.
+- Centralized shared language settings to make future languages easier to add.
+
+Infoteca is now available in four languages: English, Spanish, Portuguese and French.
+
 ## December 27, 2026 — Documentation and website update
 
 ### Kingdom 344
