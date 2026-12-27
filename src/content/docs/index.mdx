@@ -3,13 +3,20 @@ title: C2i Clan Infoteca
 description: Knowledge base, guides, rules and tools for the C2i Clan in Total Battle Kingdom 344.
 template: splash
 hero:
-  tagline: The knowledge base for the C2i Clan in Total Battle Kingdom 344.
+  tagline: >-
+    Welcome to C2i Clan Infoteca, the knowledge and tools hub for the C2i Clan in
+    Total Battle Kingdom 344. Discover clan rules, kingdom agreements, game
+    guides, interactive calculators and tools designed to help you learn,
+    improve and grow together.
   image:
     file: ../../assets/clan-emblem.png
     alt: C2i Clan Emblem
 ---
 
 import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+import InfotecaStatus from '../../components/InfotecaStatus.astro';
+
+<InfotecaStatus lang="en" />
 
 <CardGrid>
   <LinkCard
@@ -19,7 +26,7 @@ import { CardGrid, LinkCard } from '@astrojs/starlight/components';
   />
   <LinkCard
     title="Kingdom 344"
-    description="Kingdom Rules of Engagement (RoE)."
+    description="Kingdom Rules of Engagement (RoE) and United Kingdom Pact (UKP)."
     href="./kingdom/roe/"
   />
   <LinkCard

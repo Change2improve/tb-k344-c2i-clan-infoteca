@@ -1,0 +1,42 @@
+---
+title: Registro de cambios
+description: Consulta las últimas novedades y el historial de versiones de Infoteca C2i.
+---
+
+Descubre las novedades de Infoteca, incluidos los cambios en la documentación del clan y del reino, las nuevas herramientas y las mejoras del sitio web. Las actualizaciones se muestran de la más reciente a la más antigua.
+
+## 27 de diciembre de 2026 — Actualización de documentación y sitio web
+
+### Reino 344
+
+- [Reglas de enfrentamiento (RoE)](../kingdom/roe/): Los apartados 6.2 y 6.3 pasan a exigir el apoyo de al menos 10 senadores, en lugar de 5, para someter una propuesta a votación.
+- [Pacto entre reinos (UKP)](../kingdom/ukp/): El nuevo apartado 1.3 protege los portales de evento frente a ataques y exploraciones fuera de KvK. Durante KvK se levanta esta protección y los portales de evento pueden ser atacados.
+- Los anteriores apartados 1.3 y 1.4 del UKP pasan a ser 1.4 y 1.5.
+- Eliminada la nota histórica sobre la regla 1.2, cuya modificación ya está incorporada en la normativa vigente.
+
+### Sitio web
+
+- Ampliado el mensaje de bienvenida de la página de inicio.
+- Incorporadas la versión actual, la fecha de publicación de la versión y la fecha de última actualización.
+- Incorporado este registro público de cambios en inglés y español.
+
+Estas actualizaciones se realizaron sin publicar una nueva versión de software (versión 0.2.0).
+
+## Versión 0.2.0 — 25 de diciembre de 2026
+
+### Base de conocimiento y primera calculadora interactiva
+
+- Guía de bienvenida y normas oficiales del clan C2i.
+- Reglas de enfrentamiento (RoE), directrices de compensación y Pacto entre reinos (UKP) de K344.
+- Guía de ciudadelas con composiciones de tropas recomendadas.
+- Primera herramienta interactiva: la [calculadora de compensaciones RoE de K344](../tools/roe-calculator/).
+- Documentación disponible en inglés y español.
+
+[Notas de publicación de v0.2.0 en GitHub](https://github.com/Change2improve/tb-k344-c2i-clan-infoteca/releases/tag/v0.2.0)
+
+## Versión 0.1.0 — Publicación inicial
+
+- Primera versión pública de Infoteca C2i.
+- Creación de la estructura inicial del sitio web y de su documentación.
+
+Para consultar información técnica sobre las versiones, visita la [página de releases de GitHub](https://github.com/Change2improve/tb-k344-c2i-clan-infoteca/releases).

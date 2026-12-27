@@ -83,6 +83,7 @@ export default defineConfig({
             { slug: 'tools/roe-calculator' },
           ],
         },
+        { slug: 'changelog' },
       ],
     }),
   ],

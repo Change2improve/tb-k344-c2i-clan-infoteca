@@ -1,0 +1,70 @@
+---
+import packageInfo from '../../package.json';
+import status from '../data/infoteca-status.json';
+
+interface Props {
+  lang: 'en' | 'es';
+}
+
+const { lang } = Astro.props;
+const labels = {
+  en: { version: 'Version', released: 'Published', updated: 'Last updated', changelog: 'Changelog' },
+  es: { version: 'Versión', released: 'Publicación', updated: 'Última actualización', changelog: 'Registro de cambios' },
+} as const;
+const t = labels[lang];
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const changelogHref = `${base}${lang === 'es' ? '/es' : ''}/changelog/`;
+
+const formatDate = (date: string) =>
+  new Intl.DateTimeFormat(lang === 'es' ? 'es-ES' : 'en-US', {
+    dateStyle: 'long',
+    timeZone: 'UTC',
+  }).format(new Date(date + 'T00:00:00Z'));
+---
+
+<div class="not-content infoteca-status">
+  <span class="version">{t.version} {packageInfo.version}</span>
+  {status.releaseDate && (
+    <span>
+      {t.released}: <time datetime={status.releaseDate}>{formatDate(status.releaseDate)}</time>
+    </span>
+  )}
+  <span>
+    {t.updated}: <time datetime={status.lastUpdated}>{formatDate(status.lastUpdated)}</time>
+  </span>
+  <a class="changelog" href={changelogHref}>{t.changelog}</a>
+</div>
+
+<style>
+  .infoteca-status {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1rem;
+    margin-block: 0 1.5rem;
+    color: var(--sl-color-gray-3);
+    font-size: var(--sl-text-sm);
+    line-height: 1.5;
+  }
+
+  .version {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 0.375rem;
+    padding: 0.125rem 0.5rem;
+    color: var(--sl-color-accent-high);
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .changelog {
+    color: var(--sl-color-text-accent);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  time {
+    color: var(--sl-color-white);
+  }
+</style>
