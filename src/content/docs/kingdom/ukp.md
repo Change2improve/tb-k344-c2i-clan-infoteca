@@ -18,11 +18,14 @@ their description, to acknowledge acceptance of this agreement.
 belonging to other kingdoms is strictly prohibited, this includes player
 created resources, unless authorized by the King.
 
-**1.3** All violations must be reported to the King's immediately. The
+**1.3** Event portals are protected from attacks and scouts outside of KvK.
+During KvK this is lifted and event portals are open for attack.
+
+**1.4** All violations must be reported to the King's immediately. The
 offending clan will not be required to pay compensation. Instead, the
 affected Kingdom may retaliate against the offending Clan.
 
-**1.4** The transgressing clan is open to attack from the affected
+**1.5** The transgressing clan is open to attack from the affected
 retaliating Kingdom, under which circumstances the retaliation period is set
 by both King's in line with the transgression and no defensive support from
 other clans will be allowed, only for the period set by both King's.

@@ -41,7 +41,7 @@ actividades del juego y comienzan nuevos ciclos de eventos.
 
 **Casilla de recursos:** Incluye, entre otros, aserraderos (madera), minas
 de hierro, canteras (piedra), granjas (comida), aldeas (plata), minas de
-oro y montículos de dragón (oro), y manantiales (aceite).
+oro y montículos de dragón (oro), y manantiales (alquitrán).
 
 Las criptas, arenas y monstruos no se consideran casillas de recursos.
 
@@ -177,11 +177,11 @@ el nivel de su Capitolio (Capitol). El límite equivale aproximadamente a
 y modificar las RoE.
 
 **6.2** PROCEDIMIENTO DE PROPUESTA: Cualquier senador puede proponer una
-modificación de las RoE. Cuando al menos 5 senadores apoyen la propuesta,
+modificación de las RoE. Cuando al menos 10 senadores apoyen la propuesta,
 esta deberá someterse a votación.
 
 **6.3** PROCEDIMIENTO DE VOTACIÓN: Todas las propuestas apoyadas por al
-menos 5 senadores se someterán a votación. La votación permanecerá
+menos 10 senadores se someterán a votación. La votación permanecerá
 abierta durante 24 horas.
 
 Una modificación se aprueba si:

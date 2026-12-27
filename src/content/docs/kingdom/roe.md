@@ -162,9 +162,9 @@ level. The limit is approximately 24 hours of production.
 making changes to the ROE.
 
 **6.2** PROPOSAL PROCESS: Any senator can suggest a change to the ROE. Once
-at least 5 senators support the proposal, it must be put to a vote.
+at least 10 senators support the proposal, it must be put to a vote.
 
-**6.3** VOTING PROCESS: All proposals supported by at least 5 senators will
+**6.3** VOTING PROCESS: All proposals supported by at least 10 senators will
 be put to a vote. Voting will remain open for 24 hours.
 
 An amendment passes if:

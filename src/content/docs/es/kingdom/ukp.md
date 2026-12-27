@@ -21,12 +21,16 @@ primera línea de su descripción para confirmar que aceptan este acuerdo.
 fuertes y portales conmemorativos pertenecientes a otros reinos, incluidos
 los recursos creados por jugadores, salvo autorización del rey.
 
-**1.3** Todas las infracciones deben comunicarse inmediatamente a los
+**1.3** Los portales de evento están protegidos frente a ataques y
+exploraciones fuera de KvK. Durante KvK se levanta esta protección y los
+portales de evento pueden ser atacados.
+
+**1.4** Todas las infracciones deben comunicarse inmediatamente a los
 reyes. El clan infractor no estará obligado a pagar una compensación.
 En su lugar, el reino afectado podrá tomar represalias contra el clan
 infractor.
 
-**1.4** El clan infractor queda expuesto a los ataques del reino afectado
+**1.5** El clan infractor queda expuesto a los ataques del reino afectado
 que toma represalias. En estas circunstancias, el periodo de represalias
 será establecido por ambos reyes en función de la infracción, y no se
 permitirá apoyo defensivo de otros clanes, únicamente durante el periodo
