@@ -5,6 +5,18 @@ description: Consulta las últimas novedades y el historial de versiones de Info
 
 Descubre las novedades de Infoteca, incluidos los cambios en la documentación del clan y del reino, las nuevas herramientas y las mejoras del sitio web. Las actualizaciones se muestran de la más reciente a la más antigua.
 
+## Versión 0.3.0 — 27 de diciembre de 2026
+
+### Internacionalización
+
+- Incorporación del portugués y el francés, junto a los idiomas existentes, inglés y español.
+- Traducción de la página de inicio, navegación, toda la documentación disponible, guías de juego y registro de cambios a ambos nuevos idiomas.
+- Traducción completa de la interfaz de la calculadora de compensaciones RoE, incluidos los textos, la ayuda, los resultados y los mensajes de error. Los informes para el chat del juego se mantienen en inglés.
+- Adaptación de la información de versión, las fechas de publicación y los formatos numéricos a cada idioma.
+- Centralización de la configuración de idiomas compartida para facilitar futuras incorporaciones.
+
+Infoteca está ahora disponible en cuatro idiomas: inglés, español, portugués y francés.
+
 ## 27 de diciembre de 2026 — Actualización de documentación y sitio web
 
 ### Reino 344

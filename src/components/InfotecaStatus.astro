@@ -1,22 +1,24 @@
 ---
 import packageInfo from '../../package.json';
 import status from '../data/infoteca-status.json';
+import { LOCALES, localizedPath, type Lang } from '../lib/i18n';
 
 interface Props {
-  lang: 'en' | 'es';
+  lang: Lang;
 }
 
 const { lang } = Astro.props;
 const labels = {
   en: { version: 'Version', released: 'Published', updated: 'Last updated', changelog: 'Changelog' },
   es: { version: 'Versión', released: 'Publicación', updated: 'Última actualización', changelog: 'Registro de cambios' },
+  pt: { version: 'Versão', released: 'Publicação', updated: 'Última atualização', changelog: 'Histórico de alterações' },
+  fr: { version: 'Version', released: 'Publication', updated: 'Dernière mise à jour', changelog: 'Historique des modifications' },
 } as const;
 const t = labels[lang];
-const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const changelogHref = `${base}${lang === 'es' ? '/es' : ''}/changelog/`;
+const changelogHref = localizedPath(import.meta.env.BASE_URL, lang, 'changelog');
 
 const formatDate = (date: string) =>
-  new Intl.DateTimeFormat(lang === 'es' ? 'es-ES' : 'en-US', {
+  new Intl.DateTimeFormat(LOCALES[lang].intl, {
     dateStyle: 'long',
     timeZone: 'UTC',
   }).format(new Date(date + 'T00:00:00Z'));

@@ -42,6 +42,14 @@ export default defineConfig({
           label: 'Español',
           lang: 'es',
         },
+        pt: {
+          label: 'Português',
+          lang: 'pt-BR',
+        },
+        fr: {
+          label: 'Français',
+          lang: 'fr',
+        },
       },
 
       sidebar: [
@@ -49,6 +57,8 @@ export default defineConfig({
           label: 'C2i Clan',
           translations: {
             es: 'Clan C2i',
+            'pt-BR': 'Clã C2i',
+            fr: 'Clan C2i',
           },
           items: [
             { slug: 'clan/welcome' },
@@ -59,6 +69,8 @@ export default defineConfig({
           label: 'Kingdom 344',
           translations: {
             es: 'Reino 344',
+            'pt-BR': 'Reino 344',
+            fr: 'Royaume 344',
           },
           items: [
             { slug: 'kingdom/roe' },
@@ -68,7 +80,7 @@ export default defineConfig({
         },
         {
           label: 'Game Guides',
-          translations: { es: 'Guías de juego' },
+          translations: { es: 'Guías de juego', 'pt-BR': 'Guias do jogo', fr: 'Guides du jeu' },
           items: [
             { slug: 'guides/citadels' },
             { slug: 'guides/captains' },
@@ -78,7 +90,7 @@ export default defineConfig({
         },
         {
           label: 'Tools & Calculators',
-          translations: { es: 'Herramientas y calculadoras' },
+          translations: { es: 'Herramientas y calculadoras', 'pt-BR': 'Ferramentas e calculadoras', fr: 'Outils et calculateurs' },
           items: [
             { slug: 'tools/roe-calculator' },
           ],
