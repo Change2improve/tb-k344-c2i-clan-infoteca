@@ -30,13 +30,6 @@ retaliating Kingdom, under which circumstances the retaliation period is set
 by both King's in line with the transgression and no defensive support from
 other clans will be allowed, only for the period set by both King's.
 
-## Update to Rule 1.2
-
-The above UKP has been updated at 1.2 to include the protection of player
-created resources
-
-This has been approved post King discussions with the other Kingdoms.
-
 ## Related Documentation
 
 - [K344 Rules of Engagement (RoE)](../roe/)

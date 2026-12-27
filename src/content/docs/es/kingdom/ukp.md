@@ -36,14 +36,6 @@ será establecido por ambos reyes en función de la infracción, y no se
 permitirá apoyo defensivo de otros clanes, únicamente durante el periodo
 establecido por ambos reyes.
 
-## Actualización de la regla 1.2
-
-El UKP anterior ha sido actualizado en el punto 1.2 para incluir la
-protección de los recursos creados por jugadores.
-
-Esta modificación ha sido aprobada tras las conversaciones de los reyes
-con los demás reinos.
-
 ## Documentación relacionada
 
 - [Reglas de enfrentamiento (RoE) K344](../roe/)
