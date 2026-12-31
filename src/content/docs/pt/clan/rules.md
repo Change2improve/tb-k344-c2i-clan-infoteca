@@ -11,15 +11,15 @@ Perguntas, sugestões ou comentários devem ser apresentados no chat do clã.
 
 Estas regras também estão disponíveis no chat de somente leitura **\*C2i Rules** dentro do jogo.
 
-## 1. Cumprir as RoE do reino K344
+## 1. Cumprir as RoE do reino K344 e o UKP
 
-**1.1** Todos os membros do C2i devem conhecer e cumprir as [RoE do reino K344](../../kingdom/roe/).
+**1.1** Todos os membros do C2i devem conhecer e cumprir as [RoE do reino K344](../../kingdom/roe/) e o [Pacto entre reinos (UKP)](../../kingdom/ukp/).
 
-**1.2** Todos os membros devem concluir a certificação RoE do C2i. Para realizar o exame, entre em contato com qualquer Superior do C2i.
+**1.2** Todos os membros devem concluir a certificação RoE do C2i, que inclui perguntas tanto sobre as RoE quanto sobre o UKP. Para realizar o exame, entre em contato com qualquer Superior do C2i.
 
-**1.3** Se houver dúvidas sobre se uma ação pode violar as RoE ou provocar um conflito com outro clã, pergunte antes de agir.
+**1.3** Se houver dúvidas sobre se uma ação pode violar as RoE ou o UKP, ou provocar um conflito com outro clã, pergunte antes de agir.
 
-**1.4** O descumprimento das RoE pode resultar em rebaixamento de patente ou, em casos graves ou reincidentes, na expulsão do clã.
+**1.4** O descumprimento das RoE ou do UKP pode resultar em rebaixamento de patente ou, em casos graves ou reincidentes, na expulsão do clã.
 
 ## 2. Respeitar outros jogadores, aliados e suas propriedades
 
@@ -79,17 +79,25 @@ Sempre que possível, deixe as atividades aguardando ajuda por algum tempo antes
 
 ## 7. Promoções de patente
 
-**7.1** As promoções de patente no C2i baseiam-se tanto no poder do jogador (Might) quanto em sua participação ativa no clã.
+**7.1** Os membros devem concluir a certificação RoE do C2i e ter sua cidade localizada dentro do território do C2i para obter ou manter qualquer patente acima de Soldado (Soldier).
 
-**7.2** Promoção a Veterano (Veteran): 500K de poder.
+**7.2** Promoção a Veterano (Veteran): cumprimento de ambos os requisitos estabelecidos na seção 7.1, independentemente do poder (Might).
 
 **7.3** Promoção a Oficial (Officer): 1M de poder.
 
 **7.4** A promoção a Superior será decidida por consenso entre os atuais Superiores do C2i.
 
-**7.5** Cumprir o requisito de poder não garante automaticamente a promoção. A participação no clã, a atividade, a comunicação e o cumprimento das regras do C2i também serão considerados.
+**7.5** As promoções acima de Veterano também dependem da participação no clã, da atividade, da comunicação e do cumprimento das regras do C2i.
 
-## 8. Princípios do C2i
+## 8. Tomada de decisões e votações
+
+**8.1** As decisões importantes do clã devem, preferencialmente, ser discutidas e submetidas à votação pelo líder do clã e pelos Superiores do C2i, embora também possam ser tomadas diretamente quando necessário.
+
+**8.2** Qualquer membro do clã pode entrar em contato com um Superior do C2i para sugerir melhorias. Qualquer Superior pode apresentar propostas relativas à participação como membro do clã, às mudanças de patente, às alianças, ao desenvolvimento do clã, à distribuição de recompensas, às regras do clã ou a outros assuntos importantes.
+
+**8.3** Cada Superior e o líder do clã têm um voto. As votações permanecem abertas por no máximo 24 horas e podem ser encerradas antes se o resultado já estiver determinado. Em caso de empate, o voto do líder do clã é decisivo.
+
+## 9. Princípios do C2i
 
 Respeito, cooperação, apoio mútuo e melhoria contínua são os princípios fundamentais do C2i.
 

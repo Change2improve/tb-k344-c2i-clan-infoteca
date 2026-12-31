@@ -21,19 +21,22 @@ Ces règles sont également disponibles dans le chat en lecture seule suivant, d
 
 - \*C2i Rules
 
-## 2. RoE du royaume K344
+## 2. RoE du royaume K344 et UKP
 
-Tous les membres de C2i doivent connaître et respecter les règles d’engagement (RoE) du royaume 344.
+Tous les membres de C2i doivent connaître et respecter les règles d’engagement (RoE) du royaume 344 et le Pacte entre royaumes (UKP).
 
 Veuillez lire :
 
 - [Règles d’engagement (RoE) K344](../../kingdom/roe/)
+- [Pacte entre royaumes (UKP)](../../kingdom/ukp/)
 
 Veuillez également consulter le chat en lecture seule suivant, dans le jeu :
 
 - ROE/344
 
-Contactez ensuite un Supérieur de C2i pour passer la certification RoE de C2i.
+Contactez ensuite un Supérieur de C2i pour obtenir la certification RoE de C2i, qui comprend des questions sur les RoE et l’UKP.
+
+Accédez à l’[évaluation RoE et UKP](../../learning/roe-ukp-certification/) pour vous préparer et passer l’examen. Partagez votre résultat avec un Supérieur de C2i pour vérification.
 
 ## 3. Description du clan
 

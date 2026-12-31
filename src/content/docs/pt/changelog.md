@@ -5,6 +5,24 @@ description: Consulte as novidades e o histórico de versões da Infoteca C2i.
 
 Descubra as novidades da Infoteca, incluindo alterações na documentação do clã e do reino, novas ferramentas e melhorias no site. As atualizações são apresentadas da mais recente à mais antiga.
 
+## Versão 0.4.0 — 31 de dezembro de 2026
+
+### Aprendizado e certificação
+
+- Nova [ferramenta de aprendizado e certificação RoE e UKP](../learning/roe-ukp-certification/), com modos de estudo, simulação de exame e certificação.
+- Banco multilíngue de 45 perguntas (30 RoE e 15 UKP), com quatro alternativas e uma resposta correta por pergunta, explicações e referências às regras.
+- Certificação com cinco perguntas (três RoE e duas UKP), exigindo quatro acertos. O relatório de resultados em inglês pode ser compartilhado com um Superior do C2i para verificação.
+- Motor de avaliação reutilizável com perguntas e alternativas aleatorizadas.
+
+### Documentação do clã
+
+- [Regras do clã](../clan/rules/) e [guia de boas-vindas](../clan/welcome/) atualizados de acordo com as emendas 001–003 aprovadas em 29 de dezembro de 2026, relativas ao cumprimento das RoE e do UKP, às votações e aos requisitos de graduação.
+
+### Ferramentas
+
+- Novo [Total Battle Chat Formatter](../tools/chat-formatter/): contagem de caracteres, limite configurável, divisão de mensagens, numeração opcional, normalização e avisos de compatibilidade de caracteres, visualização e cópia individual.
+- Ferramentas de aprendizado e formatação disponíveis em inglês, espanhol, português e francês.
+
 ## Versão 0.3.0 — 27 de dezembro de 2026
 
 ### Internacionalização

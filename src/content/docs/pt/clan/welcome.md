@@ -21,19 +21,22 @@ As regras também estão disponíveis no seguinte chat de somente leitura dentro
 
 - \*C2i Rules
 
-## 2. RoE do reino K344
+## 2. RoE do reino K344 e UKP
 
-Todos os membros do C2i devem conhecer e cumprir as regras de combate (RoE) do reino 344.
+Todos os membros do C2i devem conhecer e cumprir as regras de combate (RoE) do reino 344 e o Pacto entre reinos (UKP).
 
 Leia:
 
 - [Regras de combate (RoE) K344](../../kingdom/roe/)
+- [Pacto entre reinos (UKP)](../../kingdom/ukp/)
 
 Consulte também o seguinte chat de somente leitura dentro do jogo:
 
 - ROE/344
 
-Em seguida, entre em contato com qualquer Superior do C2i para concluir a certificação RoE do C2i.
+Em seguida, entre em contato com qualquer Superior do C2i para concluir a certificação RoE do C2i, que inclui perguntas tanto sobre as RoE quanto sobre o UKP.
+
+Acesse a [avaliação RoE e UKP](../../learning/roe-ukp-certification/) para se preparar e fazer o exame. Compartilhe o resultado com um Superior do C2i para verificação.
 
 ## 3. Descrição do clã
 

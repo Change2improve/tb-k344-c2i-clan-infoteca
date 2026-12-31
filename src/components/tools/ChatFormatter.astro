@@ -1,0 +1,97 @@
+---
+import { resolveLanguage } from '../../lib/i18n.ts';
+import { labels } from '../../lib/text-formatter/i18n.ts';
+interface Props { lang?: string; }
+const lang=resolveLanguage(Astro.props.lang);
+const t=labels[lang];
+---
+<section class="text-formatter" data-text-formatter data-lang={lang}>
+  <div class="tf-editor">
+    <label class="tf-field">
+      <strong>{t.source}</strong>
+      <small>{t.sourceHint}</small>
+      <textarea data-tf="source" rows="9" spellcheck="false"></textarea>
+    </label>
+    <div class="tf-settings">
+      <label class="tf-field">
+        <strong>{t.limit}</strong>
+        <input data-tf="limit" type="number" min="20" max="10000" step="1" value="900" inputmode="numeric" />
+        <small>{t.limitHint}</small>
+      </label>
+      <div class="tf-checks">
+        <label><input data-tf="normalize" type="checkbox" checked /> {t.normal}</label>
+        <small>{t.normalizationHint}</small>
+        <label><input data-tf="number" type="checkbox" checked /> {t.number}</label>
+      </div>
+    </div>
+    <div class="tf-editor-actions">
+      <button data-tf="clear" type="button">{t.clear}</button>
+    </div>
+  </div>
+  <div class="tf-stats" aria-live="polite">
+    <div><small>{t.sourceCount}</small><strong data-tf="source-count">0</strong><small>{t.chars}</small></div>
+    <div><small>{t.formattedCount}</small><strong data-tf="formatted-count">0</strong><small>{t.chars}</small></div>
+    <div><small>{t.messages}</small><strong data-tf="message-count">0</strong></div>
+  </div>
+  <p class="tf-muted">{t.countHint}</p>
+  <p class="tf-error" data-tf="error" role="alert" hidden></p>
+  <p class="tf-warning" data-tf="caution" role="status" hidden></p>
+  <details data-tf="details" class="tf-details">
+    <summary data-tf="changes-summary">{t.normalized} · {t.changeDetails}</summary>
+    <label class="tf-field">
+      <small>{t.textareaHint}</small>
+      <textarea data-tf="normalized" rows="5" readonly></textarea>
+    </label>
+    <button data-tf="copy-all" type="button" disabled>{t.copyAll}</button>
+    <div data-tf="changes"></div>
+  </details>
+  <details class="tf-details">
+    <summary data-tf="warnings-summary">{t.warningDetails}</summary>
+    <div data-tf="warnings"></div>
+  </details>
+  <div data-tf="output" class="tf-output"></div>
+  <p data-tf="status" class="tf-status" role="status" aria-live="polite"></p>
+  <p class="tf-muted">{t.local} {t.privacy}</p>
+</section>
+<script>
+  import { mountTextFormatter } from '../../lib/text-formatter/app.ts';
+  document.querySelectorAll<HTMLElement>('[data-text-formatter]').forEach(mountTextFormatter);
+</script>
+<style is:global>
+  .text-formatter { display:grid; gap:1rem; margin-block:1.5rem; color:var(--sl-color-white); }
+  .text-formatter :where(p, label, small, strong, textarea, input, button, details, section, div) { margin-top:0; }
+  .text-formatter .tf-editor, .text-formatter .tf-message, .text-formatter .tf-details { display:grid; gap:.75rem; border:1px solid var(--sl-color-gray-5); padding:clamp(.75rem,2.5vw,1.15rem); border-radius:.6rem; background:var(--sl-color-bg); min-width:0; }
+  .text-formatter .tf-details:not([open]) > :not(summary) { display:none; }
+  .text-formatter .tf-details summary { font-weight:600; cursor:pointer; }
+  .text-formatter .tf-field, .text-formatter .tf-checks { display:grid; gap:.4rem; min-width:0; }
+  .text-formatter small, .text-formatter .tf-muted { font-size:.84rem; color:var(--sl-color-gray-2); }
+  .text-formatter :where(textarea,input,button) { font:inherit; }
+  .text-formatter textarea, .text-formatter input[type=number] { width:100%; min-width:0; padding:.65rem; border:1px solid var(--sl-color-gray-4); border-radius:.4rem; color:var(--sl-color-white); background:var(--sl-color-bg); }
+  .text-formatter textarea { resize:vertical; line-height:1.5; font-family:var(--sl-font-mono,monospace); font-size:.9rem; }
+  .text-formatter input[type=number] { max-width:9rem; }
+  .text-formatter .tf-settings { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr)); gap:1rem; align-items:start; }
+  .text-formatter .tf-checks label { display:flex; gap:.5rem; align-items:center; }
+  .text-formatter input[type=checkbox],.text-formatter progress { accent-color:var(--sl-color-text-accent); }
+  .text-formatter button { min-height:2.5rem; background:var(--sl-color-bg-nav); color:var(--sl-color-white); border:1px solid var(--sl-color-gray-4); border-radius:.4rem; padding:.5rem .85rem; cursor:pointer; }
+  .text-formatter button:disabled { opacity:.5; cursor:not-allowed; }
+  .text-formatter button:not(:disabled):hover { border-color:var(--sl-color-text-accent); }
+  .text-formatter button.tf-primary { background:var(--sl-color-accent-high); color:var(--sl-color-black); font-weight:650; border-color:var(--sl-color-accent-high); }
+  .text-formatter :focus-visible { outline:2px solid var(--sl-color-text-accent); outline-offset:3px; }
+  .text-formatter .tf-editor-actions, .text-formatter .tf-message-actions { display:flex; justify-content:flex-end; align-items:center; gap:.5rem; flex-wrap:wrap; }
+  .text-formatter .tf-stats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border:1px solid var(--sl-color-gray-5); border-radius:.6rem; overflow:hidden; background:var(--sl-color-bg-nav); }
+  .text-formatter .tf-stats > div { display:grid; align-content:start; text-align:center; gap:.15rem; padding:.8rem .25rem; overflow-wrap:anywhere; }
+  .text-formatter .tf-stats > div+div { border-inline-start:1px solid var(--sl-color-gray-5); }
+  .text-formatter .tf-stats strong { font-size:clamp(1.3rem,4vw,2rem); line-height:1.15; font-variant-numeric:tabular-nums; }
+  .text-formatter .tf-output { display:grid; gap:.75rem; }
+  .text-formatter .tf-message-header { display:flex; justify-content:space-between; flex-wrap:wrap; gap:.5rem; font-weight:600; }
+  .text-formatter .tf-count { color:var(--sl-color-gray-2); font-size:.85rem; font-weight:400; }
+  .text-formatter progress { width:100%; height:.55rem; }
+  .text-formatter .tf-table { overflow-x:auto; }
+  .text-formatter .tf-table table { width:100%; font-size:.85rem; }
+  .text-formatter .tf-table td { overflow-wrap:anywhere; }
+  .text-formatter .tf-error, .text-formatter .tf-warning { border-inline-start:3px solid var(--sl-color-orange-high,#bb8b2f); padding:.6rem .8rem; background:var(--sl-color-bg-nav); }
+  .text-formatter .tf-error { border-color:var(--sl-color-red-high,#c65a51); }
+  .text-formatter .tf-status:empty { display:none; }
+  .text-formatter input[aria-invalid=true] { border-color:var(--sl-color-red-high,#c65a51); }
+  @media(max-width:480px) { .text-formatter .tf-message-actions button { width:100%; } }
+</style>

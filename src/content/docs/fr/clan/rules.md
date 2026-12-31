@@ -11,15 +11,15 @@ Les questions, suggestions ou commentaires doivent être adressés dans le chat 
 
 Ces règles sont également disponibles dans le chat en lecture seule **\*C2i Rules** dans le jeu.
 
-## 1. Respecter les RoE du royaume K344
+## 1. Respecter les RoE du royaume K344 et l’UKP
 
-**1.1** Tous les membres de C2i doivent connaître et respecter les [RoE du royaume K344](../../kingdom/roe/).
+**1.1** Tous les membres de C2i doivent connaître et respecter les [RoE du royaume K344](../../kingdom/roe/) et le [Pacte entre royaumes (UKP)](../../kingdom/ukp/).
 
-**1.2** Tous les membres doivent passer la certification RoE de C2i. Pour passer l’examen, contactez un Supérieur de C2i.
+**1.2** Tous les membres doivent obtenir la certification RoE de C2i, qui comprend des questions sur les RoE et l’UKP. Pour passer l’examen, contactez un Supérieur de C2i.
 
-**1.3** En cas de doute sur le fait qu’une action puisse enfreindre les RoE ou provoquer un conflit avec un autre clan, posez la question avant d’agir.
+**1.3** En cas de doute sur le fait qu’une action puisse enfreindre les RoE ou l’UKP, ou provoquer un conflit avec un autre clan, posez la question avant d’agir.
 
-**1.4** Le non-respect des RoE peut entraîner une rétrogradation ou, dans les cas graves ou répétés, l’exclusion du clan.
+**1.4** Le non-respect des RoE ou de l’UKP peut entraîner une rétrogradation ou, dans les cas graves ou répétés, l’exclusion du clan.
 
 ## 2. Respecter les autres joueurs, les alliés et leurs biens
 
@@ -79,17 +79,25 @@ Dans la mesure du possible, laissez les activités en attente d’aide pendant u
 
 ## 7. Promotions de rang
 
-**7.1** Les promotions de rang au sein de C2i reposent à la fois sur la puissance du joueur (Might) et sur sa participation active au clan.
+**7.1** Les membres doivent obtenir la certification RoE de C2i et avoir leur ville située sur le territoire de C2i pour obtenir ou conserver tout rang supérieur à celui de Soldat (Soldier).
 
-**7.2** Promotion au rang de Vétéran (Veteran) : 500K de puissance.
+**7.2** Promotion au rang de Vétéran (Veteran) : respect des deux conditions définies à la section 7.1, quelle que soit la puissance (Might).
 
 **7.3** Promotion au rang d’Officier (Officer) : 1M de puissance.
 
 **7.4** La promotion au rang de Supérieur sera décidée par consensus entre les Supérieurs actuels de C2i.
 
-**7.5** Atteindre la puissance requise ne garantit pas automatiquement la promotion. La participation au clan, l’activité, la communication et le respect des règles de C2i seront également pris en compte.
+**7.5** Les promotions au-delà du rang de Vétéran dépendent également de la participation au clan, de l’activité, de la communication et du respect des règles de C2i.
 
-## 8. Principes de C2i
+## 8. Prise de décisions et votes
+
+**8.1** Les décisions importantes du clan devraient, de préférence, être discutées et soumises au vote du chef du clan et des Supérieurs de C2i, mais elles peuvent également être prises directement si nécessaire.
+
+**8.2** Tout membre du clan peut contacter un Supérieur de C2i pour suggérer des améliorations. Tout Supérieur peut soumettre des propositions concernant les adhésions au clan, les changements de rang, les alliances, le développement du clan, la distribution des récompenses, les règles du clan ou d’autres sujets importants.
+
+**8.3** Chaque Supérieur et le chef du clan disposent d’une voix. Les votes restent ouverts pendant 24 heures au maximum et peuvent être clôturés plus tôt si le résultat est déjà déterminé. En cas d’égalité, la voix du chef du clan est décisive.
+
+## 9. Principes de C2i
 
 Le respect, la coopération, l’entraide et l’amélioration continue sont les principes fondamentaux de C2i.
 

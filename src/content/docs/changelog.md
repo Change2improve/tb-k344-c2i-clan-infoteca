@@ -5,6 +5,24 @@ description: Discover the latest updates and release history of C2i Clan Infotec
 
 Discover what is new in Infoteca, including changes to clan and kingdom documentation, new tools and improvements to the website. Updates are listed from newest to oldest.
 
+## Version 0.4.0 — December 31, 2026
+
+### Learning & Certification
+
+- New [RoE and UKP learning and certification tool](../learning/roe-ukp-certification/), with study, exam simulation and certification modes.
+- Multilingual question bank with 45 questions (30 RoE and 15 UKP), four choices and one correct answer per question, explanations and references to the rules.
+- Certification uses five questions (three RoE and two UKP), with four correct answers required to pass. The English results report can be shared with a C2i Superior for verification.
+- Reusable evaluation engine with randomized questions and answer options.
+
+### Clan documentation
+
+- [Clan rules](../clan/rules/) and [welcome guide](../clan/welcome/) updated to reflect amendments 001–003 approved on December 29, 2026, including RoE/UKP compliance, voting and rank requirements.
+
+### Tools
+
+- New [Total Battle Chat Formatter](../tools/chat-formatter/): character count, configurable message limit, message splitting, optional numbering, character normalization and compatibility warnings, preview and individual copying.
+- New learning and formatting tools available in English, Spanish, Portuguese and French.
+
 ## Version 0.3.0 — December 27, 2026
 
 ### Internationalization

@@ -93,6 +93,14 @@ export default defineConfig({
           translations: { es: 'Herramientas y calculadoras', 'pt-BR': 'Ferramentas e calculadoras', fr: 'Outils et calculateurs' },
           items: [
             { slug: 'tools/roe-calculator' },
+            { slug: 'tools/chat-formatter' },
+          ],
+        },
+        {
+          label: 'Learning & Certification',
+          translations: { es: 'Aprendizaje y certificación', 'pt-BR': 'Aprendizado e certificação', fr: 'Apprentissage et certification' },
+          items: [
+            { slug: 'learning/roe-ukp-certification' },
           ],
         },
         { slug: 'changelog' },

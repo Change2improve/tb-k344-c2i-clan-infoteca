@@ -14,20 +14,19 @@ clan chat.
 These rules are also available in the read-only in-game chat
 **\*C2i Rules**.
 
-## 1. Follow the K344 RoE
+## 1. Follow the K344 RoE and UKP
 
-**1.1** All C2i members must know and follow the
-[K344 RoE](../../kingdom/roe/).
+**1.1** All C2i members must know and follow the [K344 RoE](../../kingdom/roe/) and the [United Kingdom Pact (UKP)](../../kingdom/ukp/).
 
-**1.2** All members must complete the C2i RoE Certification.
-To take the exam, contact any C2i Superior.
+**1.2** All members must complete the C2i RoE Certification, which includes
+questions about both the RoE and the UKP. To take the exam, contact any C2i
+Superior.
 
-**1.3** If there is any doubt about whether an action could
-violate the RoE or create a conflict with another clan,
-ask before acting.
+**1.3** If there is any doubt about whether an action could violate the RoE
+or the UKP, or create a conflict with another clan, ask before acting.
 
-**1.4** RoE violations may result in demotion or, in serious
-or repeated cases, removal from the clan.
+**1.4** Violations of the RoE or the UKP may result in demotion or, in
+serious or repeated cases, removal from the clan.
 
 ## 2. Respect other players, allies and property
 
@@ -121,22 +120,38 @@ coordinated actions.
 
 ## 7. Rank promotions
 
-**7.1** C2i rank promotions are based on both player Might
-and active participation in the clan.
+**7.1** Members must complete the C2i RoE Certification and have their city
+located within C2i territory to qualify for or retain any rank above
+Soldier.
 
-**7.2** Promotion to Veteran: 500K Might.
+**7.2** Promotion to Veteran: compliance with both requirements established
+in Section 7.1, regardless of Might.
 
 **7.3** Promotion to Officer: 1M Might.
 
-**7.4** Promotion to Superior will be decided by consensus
-among the current C2i Superiors.
+**7.4** Promotion to Superior will be decided by consensus among the current
+C2i Superiors.
 
-**7.5** Meeting the Might requirement does not automatically
-guarantee promotion. Clan participation, activity,
-communication and compliance with C2i rules will also be
-taken into account.
+**7.5** Promotions above Veteran also depend on clan participation,
+activity, communication and compliance with C2i rules.
 
-## 8. C2i Principles
+## 8. Decision-making and voting
+
+**8.1** Important clan decisions should preferably be discussed and voted on
+by the Clan Leader and C2i Superiors, although decisions may also be made
+directly when necessary.
+
+**8.2** Any clan member may contact a C2i Superior to suggest improvements.
+Any Superior may submit proposals concerning clan membership, rank changes,
+alliances, clan development, reward distribution, clan rules or other
+important matters.
+
+**8.3** Each Superior and the Clan Leader has one vote. Votes remain open
+for a maximum of 24 hours and may be closed earlier if the outcome is
+already determined. In the event of a tie, the Clan Leader's vote is
+decisive.
+
+## 9. C2i Principles
 
 Respect, cooperation, mutual support and continuous improvement
 are the basic principles of C2i.

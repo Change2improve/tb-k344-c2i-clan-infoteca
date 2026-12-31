@@ -14,22 +14,20 @@ en el chat del clan.
 Estas normas también están disponibles en el chat de solo
 lectura **\*C2i Rules** dentro del juego.
 
-## 1. Cumplir las RoE del reino K344
+## 1. Cumplir las RoE del reino K344 y el UKP
 
-**1.1** Todos los miembros de C2i deben conocer y cumplir las
-[RoE del reino K344](../../kingdom/roe/).
+**1.1** Todos los miembros de C2i deben conocer y cumplir las [RoE del reino K344](../../kingdom/roe/) y el [Pacto entre reinos (UKP)](../../kingdom/ukp/).
 
-**1.2** Todos los miembros deben completar la certificación
-RoE de C2i. Para realizar el examen, ponte en contacto
-con cualquier Superior de C2i.
+**1.2** Todos los miembros deben completar la certificación RoE de C2i, que
+incluye preguntas tanto sobre las RoE como sobre el UKP. Para realizar el
+examen, ponte en contacto con cualquier Superior de C2i.
 
-**1.3** Si existe alguna duda sobre si una acción podría
-incumplir las RoE o generar un conflicto con otro clan,
-pregunta antes de actuar.
+**1.3** Si existe alguna duda sobre si una acción podría incumplir las RoE o
+el UKP, o generar un conflicto con otro clan, pregunta antes de actuar.
 
-**1.4** El incumplimiento de las RoE puede dar lugar a
-una degradación de rango o, en casos graves o reiterados,
-a la expulsión del clan.
+**1.4** El incumplimiento de las RoE o del UKP puede dar lugar a una
+degradación de rango o, en casos graves o reiterados, a la expulsión del
+clan.
 
 ## 2. Respetar a otros jugadores, aliados y sus propiedades
 
@@ -135,23 +133,40 @@ diplomacia, eventos o acciones coordinadas.
 
 ## 7. Ascensos de rango
 
-**7.1** Los ascensos de rango en C2i se basan tanto en
-el poder del jugador (Might) como en su participación
-activa en el clan.
+**7.1** Los miembros deben completar la certificación RoE de C2i y tener su
+ciudad situada dentro del territorio de C2i para poder obtener o conservar
+cualquier rango superior al de Soldado (Soldier).
 
-**7.2** Ascenso a Veterano (Veteran): 500K de poder.
+**7.2** Ascenso a Veterano (Veteran): cumplimiento de ambos requisitos
+establecidos en el apartado 7.1, independientemente del poder (Might).
 
 **7.3** Ascenso a Oficial (Officer): 1M de poder.
 
-**7.4** El ascenso a Superior se decidirá por consenso
-entre los actuales Superiores de C2i.
+**7.4** El ascenso a Superior se decidirá por consenso entre los actuales
+Superiores de C2i.
 
-**7.5** Cumplir el requisito de poder no garantiza
-automáticamente el ascenso. También se tendrán en cuenta
-la participación en el clan, la actividad, la comunicación
-y el cumplimiento de las normas de C2i.
+**7.5** Los ascensos por encima de Veterano también dependen de la
+participación en el clan, la actividad, la comunicación y el cumplimiento de
+las normas de C2i.
 
-## 8. Principios de C2i
+## 8. Toma de decisiones y votaciones
+
+**8.1** Las decisiones importantes del clan deberían preferentemente
+debatirse y someterse a votación entre el líder del clan y los Superiores de
+C2i, aunque también podrán tomarse directamente cuando sea necesario.
+
+**8.2** Cualquier miembro del clan puede ponerse en contacto con un Superior
+de C2i para sugerir mejoras. Cualquier Superior puede presentar propuestas
+relativas a la pertenencia al clan, los cambios de rango, las alianzas, el
+desarrollo del clan, la distribución de recompensas, las normas del clan u
+otros asuntos importantes.
+
+**8.3** Cada Superior y el líder del clan disponen de un voto. Las
+votaciones permanecen abiertas durante un máximo de 24 horas y pueden
+cerrarse antes si el resultado ya está determinado. En caso de empate, el
+voto del líder del clan es decisivo.
+
+## 9. Principios de C2i
 
 El respeto, la cooperación, el apoyo mutuo y la mejora
 continua son los principios básicos de C2i.

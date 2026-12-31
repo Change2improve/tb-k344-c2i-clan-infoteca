@@ -1,0 +1,88 @@
+import type { Lang } from '../i18n.ts';
+
+const en = {
+  source:'Original text', sourceHint:'Paste or write the text you want to format.',
+  limit:'Characters per message', limitHint:'Default: 900. Adjust for the destination field.',
+  normal:'Normalize special characters', number:'Number messages automatically',
+  sourceCount:'Original', formattedCount:'Formatted', messages:'Messages',
+  chars:'characters', clear:'Clear text', empty:'Enter text to see the formatted messages.',
+  normalized:'Formatted text', changes:'Character substitutions', warnings:'Characters to review',
+  noChanges:'No substitutions.', removed:'removed', noWarnings:'No characters flagged by the compatibility heuristic.',
+  warningHint:'These characters are not necessarily unsupported. Check them in the destination before sending.',
+  warningLong:'A long word or token was divided. Review the split before copying.',
+  copy:'Copy message', copyAll:'Copy formatted text', copied:'Copied.', failed:'Clipboard unavailable. Select and copy the text manually.',
+  part:'Message', invalid:'Enter a whole number between 20 and 10,000.',
+  tooSmall:'The limit is too small for a complete character or the numbering. Increase the limit or disable numbering.',
+  error:'Could not format the text.', local:'Processing is local in your browser. The tool does not send messages or bypass chat restrictions.',
+  countHint:'Count uses UTF-16 units (some emoji count as more than one). Actual platform counting may differ.',
+  normalizationHint:'Replaces common typographic symbols and removes selected invisible formatting marks. Accents and words are kept.',
+  changeDetails:'See changes', warningDetails:'See flagged characters', textareaHint:'Read-only preview; edit the original above.',
+  originalChar:'Original', replacement:'Replacement', occurrences:'Count',
+  emptySource:'No text to copy.', tab:'TAB', newline:'LINE BREAK', carriage:'CR', space:'SPACE', omitted:'Additional entries not shown',
+  privacy:'Nothing is uploaded or stored by the tool.'
+};
+type Labels = typeof en;
+const es: Labels = {
+  source:'Texto original', sourceHint:'Pega o escribe el texto que deseas formatear.',
+  limit:'Caracteres por mensaje', limitHint:'Por defecto: 900. Ajusta el valor al campo de destino.',
+  normal:'Normalizar caracteres especiales', number:'Numerar mensajes automáticamente',
+  sourceCount:'Original', formattedCount:'Formateado', messages:'Mensajes',
+  chars:'caracteres', clear:'Limpiar texto', empty:'Introduce texto para ver los mensajes formateados.',
+  normalized:'Texto formateado', changes:'Sustituciones de caracteres', warnings:'Caracteres para revisar',
+  noChanges:'Sin sustituciones.', removed:'eliminado', noWarnings:'La comprobación de compatibilidad no ha marcado caracteres.',
+  warningHint:'Estos caracteres no son necesariamente incompatibles. Compruébalos en el destino antes de enviar el texto.',
+  warningLong:'Se ha dividido una palabra o un bloque largo. Revisa la división antes de copiar.',
+  copy:'Copiar mensaje', copyAll:'Copiar texto formateado', copied:'Copiado.', failed:'Portapapeles no disponible. Selecciona y copia el texto manualmente.',
+  part:'Mensaje', invalid:'Introduce un número entero entre 20 y 10.000.',
+  tooSmall:'El límite es demasiado pequeño para un carácter completo o la numeración. Auméntalo o desactiva la numeración.',
+  error:'No se pudo formatear el texto.', local:'El procesamiento es local en tu navegador. La herramienta no envía mensajes ni evita las restricciones del chat.',
+  countHint:'El recuento utiliza unidades UTF-16 (algunos emojis cuentan como más de una). El recuento real del destino puede diferir.',
+  normalizationHint:'Sustituye símbolos tipográficos comunes y elimina determinadas marcas invisibles de formato. Conserva los acentos y las palabras.',
+  changeDetails:'Ver cambios', warningDetails:'Ver caracteres marcados', textareaHint:'Vista previa de solo lectura; edita el original arriba.',
+  originalChar:'Original', replacement:'Sustitución', occurrences:'Cantidad',
+  emptySource:'No hay texto para copiar.', tab:'TABULACIÓN', newline:'SALTO DE LÍNEA', carriage:'CR', space:'ESPACIO', omitted:'Entradas adicionales no mostradas',
+  privacy:'La herramienta no sube ni almacena el texto.'
+};
+const pt: Labels = {
+  source:'Texto original', sourceHint:'Cole ou escreva o texto que deseja formatar.',
+  limit:'Caracteres por mensagem', limitHint:'Padrão: 900. Ajuste o valor ao campo de destino.',
+  normal:'Normalizar caracteres especiais', number:'Numerar mensagens automaticamente',
+  sourceCount:'Original', formattedCount:'Formatado', messages:'Mensagens',
+  chars:'caracteres', clear:'Limpar texto', empty:'Digite um texto para ver as mensagens formatadas.',
+  normalized:'Texto formatado', changes:'Substituições de caracteres', warnings:'Caracteres para revisar',
+  noChanges:'Sem substituições.', removed:'removido', noWarnings:'A verificação de compatibilidade não sinalizou caracteres.',
+  warningHint:'Esses caracteres não são necessariamente incompatíveis. Confira no destino antes de enviar.',
+  warningLong:'Uma palavra ou um bloco longo foi dividido. Revise a divisão antes de copiar.',
+  copy:'Copiar mensagem', copyAll:'Copiar texto formatado', copied:'Copiado.', failed:'Área de transferência indisponível. Selecione e copie o texto manualmente.',
+  part:'Mensagem', invalid:'Digite um número inteiro entre 20 e 10.000.',
+  tooSmall:'O limite é pequeno demais para um caractere completo ou a numeração. Aumente-o ou desative a numeração.',
+  error:'Não foi possível formatar o texto.', local:'O processamento é local no navegador. A ferramenta não envia mensagens nem contorna restrições do chat.',
+  countHint:'A contagem usa unidades UTF-16 (alguns emojis contam como mais de uma). A contagem real do destino pode ser diferente.',
+  normalizationHint:'Substitui símbolos tipográficos comuns e remove determinadas marcas invisíveis de formatação. Preserva acentos e palavras.',
+  changeDetails:'Ver alterações', warningDetails:'Ver caracteres sinalizados', textareaHint:'Prévia somente para leitura; edite o original acima.',
+  originalChar:'Original', replacement:'Substituição', occurrences:'Quantidade',
+  emptySource:'Não há texto para copiar.', tab:'TABULAÇÃO', newline:'QUEBRA DE LINHA', carriage:'CR', space:'ESPAÇO', omitted:'Entradas adicionais não exibidas',
+  privacy:'A ferramenta não envia nem armazena o texto.'
+};
+const fr: Labels = {
+  source:'Texte original', sourceHint:'Collez ou saisissez le texte à mettre en forme.',
+  limit:'Caractères par message', limitHint:'Par défaut : 900. Adaptez la valeur au champ de destination.',
+  normal:'Normaliser les caractères spéciaux', number:'Numéroter automatiquement les messages',
+  sourceCount:'Original', formattedCount:'Mis en forme', messages:'Messages',
+  chars:'caractères', clear:'Effacer le texte', empty:'Saisissez un texte pour voir les messages mis en forme.',
+  normalized:'Texte mis en forme', changes:'Remplacements de caractères', warnings:'Caractères à vérifier',
+  noChanges:'Aucun remplacement.', removed:'supprimé', noWarnings:'Aucun caractère signalé par le contrôle de compatibilité.',
+  warningHint:'Ces caractères ne sont pas nécessairement incompatibles. Vérifiez-les dans la destination avant l’envoi.',
+  warningLong:'Un mot ou un bloc long a été divisé. Vérifiez la coupure avant de copier.',
+  copy:'Copier le message', copyAll:'Copier le texte mis en forme', copied:'Copié.', failed:'Presse-papiers indisponible. Sélectionnez et copiez le texte manuellement.',
+  part:'Message', invalid:'Saisissez un nombre entier entre 20 et 10 000.',
+  tooSmall:'La limite est trop petite pour un caractère complet ou la numérotation. Augmentez-la ou désactivez la numérotation.',
+  error:'Impossible de mettre le texte en forme.', local:'Le traitement est local dans le navigateur. L’outil n’envoie pas de messages et ne contourne pas les restrictions du chat.',
+  countHint:'Le décompte utilise les unités UTF-16 (certains emojis comptent pour plusieurs unités). Le décompte réel de la destination peut varier.',
+  normalizationHint:'Remplace les symboles typographiques courants et supprime certaines marques invisibles de mise en forme. Conserve les accents et les mots.',
+  changeDetails:'Voir les modifications', warningDetails:'Voir les caractères signalés', textareaHint:'Aperçu en lecture seule ; modifiez l’original ci-dessus.',
+  originalChar:'Original', replacement:'Remplacement', occurrences:'Nombre',
+  emptySource:'Aucun texte à copier.', tab:'TABULATION', newline:'SAUT DE LIGNE', carriage:'CR', space:'ESPACE', omitted:'Entrées supplémentaires non affichées',
+  privacy:'L’outil ne téléverse ni ne conserve le texte.'
+};
+export const labels: Record<Lang,Labels> = {en,es,pt,fr};

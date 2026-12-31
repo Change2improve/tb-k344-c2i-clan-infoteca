@@ -1,0 +1,25 @@
+---
+import '../../styles/evaluation.css';
+import type { Language } from '../../lib/evaluation-ui/helpers.ts';
+interface Props { lang: Language; }
+const { lang } = Astro.props;
+const fallback = {
+  en: 'Enable JavaScript to use the assessment.',
+  es: 'Activa JavaScript para utilizar la evaluación.',
+  pt: 'Ative o JavaScript para usar a avaliação.',
+  fr: 'Activez JavaScript pour utiliser l’évaluation.'
+};
+---
+<section class="evaluation-app" data-evaluation="roe-ukp" data-lang={lang}>
+  <p>{fallback[lang]}</p>
+</section>
+<script>
+  import en from '../../data/evaluation/k344-roe-ukp/en.json';
+  import es from '../../data/evaluation/k344-roe-ukp/es.json';
+  import pt from '../../data/evaluation/k344-roe-ukp/pt.json';
+  import fr from '../../data/evaluation/k344-roe-ukp/fr.json';
+  import config from '../../data/evaluation/k344-roe-ukp/certification.json';
+  import { mountEvaluation } from '../../lib/evaluation-ui/app.js';
+  document.querySelectorAll<HTMLElement>('[data-evaluation="roe-ukp"]').forEach(root =>
+    mountEvaluation(root, { banks: { en, es, pt, fr }, config, base: import.meta.env.BASE_URL }));
+</script>
