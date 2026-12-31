@@ -101,7 +101,6 @@ export default defineConfig({
           translations: { es: 'Aprendizaje y certificación', 'pt-BR': 'Aprendizado e certificação', fr: 'Apprentissage et certification' },
           items: [
             { slug: 'learning/roe-ukp-certification' },
-            { slug: 'learning/crypts-assessment' },
           ],
         },
         { slug: 'changelog' },

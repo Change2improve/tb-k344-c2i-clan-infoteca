@@ -17,7 +17,7 @@ Reports are self-reported, not authenticated. No accounts, network submission, d
 
 The browser controller accepts an optional `profile` with modes, topic IDs, document IDs, localized label overrides, a reference URL function and `showPass`. Its default remains the RoE/UKP certification profile. Shared styles are in `src/styles/evaluation.css`.
 
-`profiles.ts` defines the crypts profile; `CryptAssessment.astro` loads its four compatible banks and configuration from `src/data/evaluation/crypts`. The user may study by topic or take an eight-question self-assessment (two questions per topic) with review at the end. No name, certificate or pass/fail label is shown. Schema 1 requires a positive internal minimumCorrect value; the crypts config uses 1 solely to satisfy that contract. The UI displays only the score, not the internal pass flag. References point to stable anchors in the localized guide. The pure engine is unchanged.
+The crypts guide and its self-assessment are deferred to a future release. The generic profile support remains available for subsequent guides.
 
 Future guides can supply new banks, configuration and a profile; preserve question and option IDs across translations. Test RoE/UKP separately to protect its existing behavior.
 

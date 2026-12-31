@@ -5,6 +5,24 @@ description: Découvrez les dernières nouveautés et l’historique des version
 
 Découvrez les nouveautés d’Infoteca, notamment les modifications de la documentation du clan et du royaume, les nouveaux outils et les améliorations du site. Les mises à jour sont présentées de la plus récente à la plus ancienne.
 
+## Version 0.4.0 — 31 décembre 2026
+
+### Apprentissage et certification
+
+- Nouvel [outil d’apprentissage et de certification RoE et UKP](../learning/roe-ukp-certification/), avec modes étude, simulation d’examen et certification.
+- Banque multilingue de 45 questions (30 RoE et 15 UKP), avec quatre choix et une seule bonne réponse par question, des explications et des références aux règles.
+- Certification de cinq questions (trois RoE et deux UKP), avec quatre bonnes réponses requises. Le rapport de résultats en anglais peut être transmis à un Supérieur de C2i pour vérification.
+- Moteur d’évaluation réutilisable avec questions et choix aléatoires.
+
+### Documentation du clan
+
+- Mise à jour des [règles du clan](../clan/rules/) et du [guide de bienvenue](../clan/welcome/) conformément aux amendements 001–003 approuvés le 29 décembre 2026, concernant le respect des RoE et de l’UKP, les votes et les conditions de grade.
+
+### Outils
+
+- Nouveau [Total Battle Chat Formatter](../tools/chat-formatter/) : compteur de caractères, limite configurable, découpage des messages, numérotation facultative, normalisation et avertissements de compatibilité des caractères, aperçu et copie individuelle.
+- Outils d’apprentissage et de mise en forme disponibles en anglais, espagnol, portugais et français.
+
 ## Version 0.3.0 — 27 décembre 2026
 
 ### Internationalisation
