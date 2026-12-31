@@ -23,21 +23,22 @@ in-game chat:
 
 - *C2i Rules
 
-## 2. K344 RoE
+## 2. K344 RoE and UKP
 
-All C2i members must know and follow the Kingdom 344
-Rules of Engagement (RoE).
+All C2i members must know and follow the Kingdom 344 Rules of Engagement
+(RoE) and the United Kingdom Pact (UKP).
 
 Please read:
 
 - [K344 Rules of Engagement (RoE)](../../kingdom/roe/)
+- [United Kingdom Pact (UKP)](../../kingdom/ukp/)
 
 Please read the following read-only in-game chat:
 
 - ROE/344
 
-Then contact any C2i Superior to complete the C2i
-RoE Certification.
+Then contact any C2i Superior to complete the C2i RoE Certification, which
+includes questions about both the RoE and the UKP.
 
 ## 3. Clan Description
 
