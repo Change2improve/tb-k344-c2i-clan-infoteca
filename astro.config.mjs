@@ -93,6 +93,7 @@ export default defineConfig({
           translations: { es: 'Herramientas y calculadoras', 'pt-BR': 'Ferramentas e calculadoras', fr: 'Outils et calculateurs' },
           items: [
             { slug: 'tools/roe-calculator' },
+            { slug: 'tools/chat-formatter' },
           ],
         },
         {
