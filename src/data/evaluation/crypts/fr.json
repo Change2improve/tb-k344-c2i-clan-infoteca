@@ -1,0 +1,489 @@
+{
+  "id": "crypts",
+  "schemaVersion": 1,
+  "revision": "1.0.0",
+  "language": "fr",
+  "title": "Autoévaluation des cryptes",
+  "questions": [
+    {
+      "id": "crypt-001",
+      "topic": "types",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "types"
+      },
+      "prompt": "Quelle crypte choisir pour obtenir des matériaux d’équipement standard ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Commune"
+        },
+        {
+          "id": "b",
+          "text": "Rare"
+        },
+        {
+          "id": "c",
+          "text": "Épique uniquement"
+        },
+        {
+          "id": "d",
+          "text": "Arène"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Les cryptes communes fournissent des matériaux d’équipement standard."
+    },
+    {
+      "id": "crypt-002",
+      "topic": "types",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "types"
+      },
+      "prompt": "Quelle récompense principale distingue les cryptes rares ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gemmes pour l’équipement"
+        },
+        {
+          "id": "b",
+          "text": "Matériaux standard uniquement"
+        },
+        {
+          "id": "c",
+          "text": "Potions de rage"
+        },
+        {
+          "id": "d",
+          "text": "Titres du clan"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Les cryptes rares fournissent des gemmes pour l’équipement."
+    },
+    {
+      "id": "crypt-003",
+      "topic": "types",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "types"
+      },
+      "prompt": "En plus de la recherche et de l’huile rare, que faut-il pour une crypte rare ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une clé du niveau correspondant"
+        },
+        {
+          "id": "b",
+          "text": "Une clé de n’importe quel niveau"
+        },
+        {
+          "id": "c",
+          "text": "De l’huile épique"
+        },
+        {
+          "id": "d",
+          "text": "Un titre du clan"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "La clé doit correspondre au niveau ; les forteresses elfes de ce niveau peuvent la fournir."
+    },
+    {
+      "id": "crypt-004",
+      "topic": "types",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "types"
+      },
+      "prompt": "Quelle recherche débloque initialement les cryptes épiques ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cryptes III"
+        },
+        {
+          "id": "b",
+          "text": "Remparts III"
+        },
+        {
+          "id": "c",
+          "text": "Caravane III"
+        },
+        {
+          "id": "d",
+          "text": "Aucune recherche"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Les cryptes épiques nécessitent Cryptes III à l’Académie."
+    },
+    {
+      "id": "crypt-005",
+      "topic": "preparation",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "preparation"
+      },
+      "prompt": "Quel capitaine est spécialisé dans l’exploration des cryptes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Carter"
+        },
+        {
+          "id": "b",
+          "text": "Stror"
+        },
+        {
+          "id": "c",
+          "text": "Tengel"
+        },
+        {
+          "id": "d",
+          "text": "Doria"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Carter améliore l’efficacité d’exploration et la capacité d’huile."
+    },
+    {
+      "id": "crypt-006",
+      "topic": "preparation",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "preparation"
+      },
+      "prompt": "Quelle ressource l’atelier d’huile produit-il pour les cryptes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Huile verte"
+        },
+        {
+          "id": "b",
+          "text": "Clés d’huile rare"
+        },
+        {
+          "id": "c",
+          "text": "Gemmes"
+        },
+        {
+          "id": "d",
+          "text": "Équipement unique"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "L’atelier fournit de l’huile verte et détermine la capacité de stockage."
+    },
+    {
+      "id": "crypt-007",
+      "topic": "preparation",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "preparation"
+      },
+      "prompt": "Que vérifier avant de lancer une expédition ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Type, niveau, progression restante et conditions d’accès"
+        },
+        {
+          "id": "b",
+          "text": "Uniquement le nom de la ville"
+        },
+        {
+          "id": "c",
+          "text": "Uniquement le portrait du capitaine"
+        },
+        {
+          "id": "d",
+          "text": "Uniquement le rang du clan"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Vérifier la crypte et les ressources aide à choisir une marche réalisable."
+    },
+    {
+      "id": "crypt-008",
+      "topic": "preparation",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "preparation"
+      },
+      "prompt": "Que faire si vous manquez d’huile rare ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Choisir une autre crypte accessible ou obtenir de l’huile rare"
+        },
+        {
+          "id": "b",
+          "text": "La remplacer par de l’huile verte"
+        },
+        {
+          "id": "c",
+          "text": "La remplacer par de l’huile épique"
+        },
+        {
+          "id": "d",
+          "text": "Ignorer le besoin en huile"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Les trois catégories d’huile ne sont pas interchangeables."
+    },
+    {
+      "id": "crypt-009",
+      "topic": "efficiency",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "efficiency"
+      },
+      "prompt": "Que change la réduction du coût d’exploration ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La quantité d’huile nécessaire"
+        },
+        {
+          "id": "b",
+          "text": "Le type de récompense"
+        },
+        {
+          "id": "c",
+          "text": "Le niveau de la clé"
+        },
+        {
+          "id": "d",
+          "text": "Le rang du clan"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "La réduction du coût diminue l’huile requise, pas le type de récompense."
+    },
+    {
+      "id": "crypt-010",
+      "topic": "efficiency",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "efficiency"
+      },
+      "prompt": "Que change l’efficacité d’exploration ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La progression par marche"
+        },
+        {
+          "id": "b",
+          "text": "Le type de clé requis"
+        },
+        {
+          "id": "c",
+          "text": "L’appartenance au clan"
+        },
+        {
+          "id": "d",
+          "text": "Le type d’huile produite"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "L’efficacité augmente la progression de chaque marche."
+    },
+    {
+      "id": "crypt-011",
+      "topic": "efficiency",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "efficiency"
+      },
+      "prompt": "La chance d’exploration double garantit-elle toujours le double de progression ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non, c’est une probabilité"
+        },
+        {
+          "id": "b",
+          "text": "Oui, à tous les niveaux"
+        },
+        {
+          "id": "c",
+          "text": "Oui, avec n’importe quel capitaine"
+        },
+        {
+          "id": "d",
+          "text": "Oui, avec une clé rare"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Une chance peut permettre une progression supplémentaire, sans garantie."
+    },
+    {
+      "id": "crypt-012",
+      "topic": "efficiency",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "efficiency"
+      },
+      "prompt": "Deux marches du même type et niveau coûtent chacune 1 000 unités d’huile. L’une avance de 50 % et l’autre de 80 %. Laquelle gagne plus de progression par huile ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Celle à 80 %"
+        },
+        {
+          "id": "b",
+          "text": "Celle à 50 %"
+        },
+        {
+          "id": "c",
+          "text": "Elles sont identiques"
+        },
+        {
+          "id": "d",
+          "text": "Impossible de comparer la progression par huile"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "À coût égal, 80 % représente plus de progression que 50 %. Les chiffres sont illustratifs."
+    },
+    {
+      "id": "crypt-013",
+      "topic": "clan",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "clan"
+      },
+      "prompt": "Quel objectif d’exploration peut générer un coffre cadeau pour le clan ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Terminer une crypte à 100 %"
+        },
+        {
+          "id": "b",
+          "text": "Ouvrir uniquement la carte"
+        },
+        {
+          "id": "c",
+          "text": "Toute progression de 1 %"
+        },
+        {
+          "id": "d",
+          "text": "Changer le nom du capitaine"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Terminer une crypte est une activité susceptible de générer un coffre."
+    },
+    {
+      "id": "crypt-014",
+      "topic": "clan",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "clan"
+      },
+      "prompt": "Si vous recherchez des coffres cadeaux pour le clan, quel plan est le plus pertinent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Privilégier les cryptes qu’il est possible de terminer"
+        },
+        {
+          "id": "b",
+          "text": "Ouvrir beaucoup de cryptes et les laisser inachevées"
+        },
+        {
+          "id": "c",
+          "text": "Ne jamais récupérer les cadeaux"
+        },
+        {
+          "id": "d",
+          "text": "Choisir les cryptes uniquement pour leur apparence"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Une crypte terminée satisfait la condition d’achèvement pour un cadeau éventuel."
+    },
+    {
+      "id": "crypt-015",
+      "topic": "clan",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "clan"
+      },
+      "prompt": "Que comparer pour planifier les prochaines marches ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Huile dépensée, progression et temps de trajet"
+        },
+        {
+          "id": "b",
+          "text": "Uniquement le niveau maximal disponible"
+        },
+        {
+          "id": "c",
+          "text": "Uniquement votre nom"
+        },
+        {
+          "id": "d",
+          "text": "Uniquement le jour de la semaine"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Comparer des cryptes similaires à partir de résultats réels aide à identifier le facteur limitant."
+    },
+    {
+      "id": "crypt-016",
+      "topic": "clan",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "clan"
+      },
+      "prompt": "Selon les définitions de K344, les cryptes sont-elles des cases de ressources ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non"
+        },
+        {
+          "id": "b",
+          "text": "Oui, toutes"
+        },
+        {
+          "id": "c",
+          "text": "Uniquement les rares"
+        },
+        {
+          "id": "d",
+          "text": "Uniquement les épiques"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "N’appliquez pas automatiquement aux cryptes les protections des cases de ressources ; consultez les règles applicables."
+    }
+  ]
+}

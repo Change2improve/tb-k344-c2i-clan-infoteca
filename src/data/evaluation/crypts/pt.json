@@ -1,0 +1,489 @@
+{
+  "id": "crypts",
+  "schemaVersion": 1,
+  "revision": "1.0.0",
+  "language": "pt",
+  "title": "Autoavaliação de criptas",
+  "questions": [
+    {
+      "id": "crypt-001",
+      "topic": "types",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "types"
+      },
+      "prompt": "Qual cripta escolher para obter materiais de equipamentos padrão?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comum"
+        },
+        {
+          "id": "b",
+          "text": "Rara"
+        },
+        {
+          "id": "c",
+          "text": "Somente épica"
+        },
+        {
+          "id": "d",
+          "text": "Arena"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Criptas comuns fornecem materiais para equipamentos padrão."
+    },
+    {
+      "id": "crypt-002",
+      "topic": "types",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "types"
+      },
+      "prompt": "Qual recompensa principal distingue as criptas raras?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gemas para equipamentos"
+        },
+        {
+          "id": "b",
+          "text": "Somente materiais padrão"
+        },
+        {
+          "id": "c",
+          "text": "Poções de fúria"
+        },
+        {
+          "id": "d",
+          "text": "Títulos do clã"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Criptas raras fornecem gemas para equipamentos."
+    },
+    {
+      "id": "crypt-003",
+      "topic": "types",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "types"
+      },
+      "prompt": "Além da pesquisa e do alcatrão raro, o que é exigido para uma cripta rara?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma chave do nível correspondente"
+        },
+        {
+          "id": "b",
+          "text": "Uma chave de qualquer nível"
+        },
+        {
+          "id": "c",
+          "text": "Alcatrão épico"
+        },
+        {
+          "id": "d",
+          "text": "Um título do clã"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A chave deve corresponder ao nível; cidadelas élficas desse nível podem fornecê-la."
+    },
+    {
+      "id": "crypt-004",
+      "topic": "types",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "types"
+      },
+      "prompt": "Qual pesquisa desbloqueia inicialmente as criptas épicas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Criptas III"
+        },
+        {
+          "id": "b",
+          "text": "Muralhas III"
+        },
+        {
+          "id": "c",
+          "text": "Caravana III"
+        },
+        {
+          "id": "d",
+          "text": "Nenhuma pesquisa"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Criptas épicas exigem Criptas III na Academia."
+    },
+    {
+      "id": "crypt-005",
+      "topic": "preparation",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "preparation"
+      },
+      "prompt": "Qual capitão é especializado em explorar criptas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Carter"
+        },
+        {
+          "id": "b",
+          "text": "Stror"
+        },
+        {
+          "id": "c",
+          "text": "Tengel"
+        },
+        {
+          "id": "d",
+          "text": "Doria"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Carter melhora a eficiência de exploração e a capacidade de alcatrão."
+    },
+    {
+      "id": "crypt-006",
+      "topic": "preparation",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "preparation"
+      },
+      "prompt": "Qual recurso a oficina de alcatrão produz para criptas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Alcatrão verde"
+        },
+        {
+          "id": "b",
+          "text": "Chaves de alcatrão raro"
+        },
+        {
+          "id": "c",
+          "text": "Gemas"
+        },
+        {
+          "id": "d",
+          "text": "Equipamento único"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A oficina fornece alcatrão verde e determina a capacidade de armazenamento."
+    },
+    {
+      "id": "crypt-007",
+      "topic": "preparation",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "preparation"
+      },
+      "prompt": "Antes de enviar uma expedição, o que verificar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tipo, nível, progresso restante e requisitos"
+        },
+        {
+          "id": "b",
+          "text": "Somente o nome da cidade"
+        },
+        {
+          "id": "c",
+          "text": "Somente o retrato do capitão"
+        },
+        {
+          "id": "d",
+          "text": "Somente a patente no clã"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Verificar a cripta e os suprimentos ajuda a escolher uma marcha viável."
+    },
+    {
+      "id": "crypt-008",
+      "topic": "preparation",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "preparation"
+      },
+      "prompt": "O que fazer se faltar alcatrão raro?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Escolher outra cripta acessível ou repor alcatrão raro"
+        },
+        {
+          "id": "b",
+          "text": "Substituir por alcatrão verde"
+        },
+        {
+          "id": "c",
+          "text": "Substituir por alcatrão épico"
+        },
+        {
+          "id": "d",
+          "text": "Ignorar o requisito"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Os três tipos de alcatrão não são intercambiáveis."
+    },
+    {
+      "id": "crypt-009",
+      "topic": "efficiency",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "efficiency"
+      },
+      "prompt": "O que melhora ao reduzir o custo de exploração?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quantidade de alcatrão necessária"
+        },
+        {
+          "id": "b",
+          "text": "Tipo de recompensa"
+        },
+        {
+          "id": "c",
+          "text": "Nível da chave"
+        },
+        {
+          "id": "d",
+          "text": "Patente no clã"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Reduzir o custo diminui o alcatrão necessário, não o tipo de recompensa."
+    },
+    {
+      "id": "crypt-010",
+      "topic": "efficiency",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "efficiency"
+      },
+      "prompt": "O que a eficiência de exploração melhora?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Progresso por marcha"
+        },
+        {
+          "id": "b",
+          "text": "Tipo de chave necessária"
+        },
+        {
+          "id": "c",
+          "text": "Participação no clã"
+        },
+        {
+          "id": "d",
+          "text": "Tipo de alcatrão produzido"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A eficiência aumenta o progresso de cada marcha."
+    },
+    {
+      "id": "crypt-011",
+      "topic": "efficiency",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "efficiency"
+      },
+      "prompt": "A chance de exploração dupla garante sempre o dobro de progresso?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Não, é probabilística"
+        },
+        {
+          "id": "b",
+          "text": "Sim, em todos os níveis"
+        },
+        {
+          "id": "c",
+          "text": "Sim, com qualquer capitão"
+        },
+        {
+          "id": "d",
+          "text": "Sim, com uma chave rara"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Uma chance pode trazer progresso extra, mas não é garantia."
+    },
+    {
+      "id": "crypt-012",
+      "topic": "efficiency",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "efficiency"
+      },
+      "prompt": "Duas marchas de mesmo tipo e nível gastam 1.000 de alcatrão cada. Uma avança 50% e outra 80%. Qual ganha mais progresso por alcatrão?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A de 80%"
+        },
+        {
+          "id": "b",
+          "text": "A de 50%"
+        },
+        {
+          "id": "c",
+          "text": "São iguais"
+        },
+        {
+          "id": "d",
+          "text": "Não é possível comparar o progresso por alcatrão"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Com o mesmo gasto, 80% é mais progresso que 50%. Os valores são ilustrativos."
+    },
+    {
+      "id": "crypt-013",
+      "topic": "clan",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "clan"
+      },
+      "prompt": "Qual marco de exploração pode gerar um baú de presente para o clã?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Completar uma cripta a 100%"
+        },
+        {
+          "id": "b",
+          "text": "Somente abrir o mapa"
+        },
+        {
+          "id": "c",
+          "text": "Qualquer avanço de 1%"
+        },
+        {
+          "id": "d",
+          "text": "Alterar o nome do capitão"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Concluir uma cripta é uma atividade que pode gerar um baú."
+    },
+    {
+      "id": "crypt-014",
+      "topic": "clan",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "clan"
+      },
+      "prompt": "Se o objetivo é ganhar baús de presente para o clã, qual plano faz mais sentido?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Priorizar a conclusão de criptas viáveis"
+        },
+        {
+          "id": "b",
+          "text": "Abrir muitas criptas e deixá-las incompletas"
+        },
+        {
+          "id": "c",
+          "text": "Nunca coletar presentes"
+        },
+        {
+          "id": "d",
+          "text": "Escolher criptas apenas pela aparência"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Uma cripta concluída atende à condição de finalização para um possível presente."
+    },
+    {
+      "id": "crypt-015",
+      "topic": "clan",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "clan"
+      },
+      "prompt": "O que comparar ao planejar próximas marchas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Alcatrão gasto, progresso e tempo de deslocamento"
+        },
+        {
+          "id": "b",
+          "text": "Somente o maior nível disponível"
+        },
+        {
+          "id": "c",
+          "text": "Somente seu nome"
+        },
+        {
+          "id": "d",
+          "text": "Somente o dia da semana"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Comparar criptas semelhantes pelos resultados reais ajuda a identificar o fator limitante."
+    },
+    {
+      "id": "crypt-016",
+      "topic": "clan",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "clan"
+      },
+      "prompt": "Segundo as definições de K344, criptas são locais de recursos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Não"
+        },
+        {
+          "id": "b",
+          "text": "Sim, todas"
+        },
+        {
+          "id": "c",
+          "text": "Somente as raras"
+        },
+        {
+          "id": "d",
+          "text": "Somente as épicas"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Não aplique automaticamente às criptas as proteções dos locais de recursos; consulte as regras aplicáveis."
+    }
+  ]
+}

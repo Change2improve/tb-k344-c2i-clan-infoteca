@@ -2,14 +2,18 @@ import { startSession, answerQuestion, finishSession, getSessionView, getResult 
 import { studyConfig, referenceUrl, certificationReport } from './helpers.ts';
 import { translations } from './i18n.ts';
 
-export function mountEvaluation(root, { banks, config, base }) {
+export function mountEvaluation(root, { banks, config, base, profile = {} }) {
+  const modes = profile.modes ?? ['study','simulation','certification'];
+  const topics = profile.topics ?? ['roe','ukp'];
+  const documents = profile.documents ?? ['roe','ukp'];
+  const urlFor = profile.referenceUrl ?? referenceUrl;
   if (root.dataset.mounted) return;
   root.dataset.mounted = 'true';
   let lang = root.dataset.lang in translations ? root.dataset.lang : 'en';
   let mode = 'study', topic = 'all', count = 5, name = '', session = null, index = 0;
   let drafts = {};
   const uid = 'evaluation-' + (root.id || Math.random().toString(36).slice(2));
-  const t = key => translations[lang][key] ?? key;
+  const t = key => profile.labels?.[lang]?.[key] ?? translations[lang][key] ?? key;
   const bank = () => banks[lang];
   function el(tag, text, cls) {
     const node = document.createElement(tag);
@@ -44,14 +48,14 @@ export function mountEvaluation(root, { banks, config, base }) {
     const h = el(level, label); h.tabIndex = -1; h.dataset.focusHeading = ''; return h;
   }
   function reference(document, section) {
-    const a = el('a', t(document) + (section ? ' § ' + section : ''));
-    a.href = referenceUrl(base, lang, document);
+    const a = el('a', t(document) + (section ? ' § ' + (profile.labels ? t(section) : section) : ''));
+    a.href = urlFor(base, lang, document, section);
     a.target = '_blank'; a.rel = 'noopener noreferrer';
     return a;
   }
   function references() {
     const div = el('div', undefined, 'ev-refs');
-    div.append(el('small', t('refs')), reference('roe'), reference('ukp'));
+    div.append(el('small', t('refs')), ...documents.map(doc => reference(doc)));
     return div;
   }
   function reset() { session = null; drafts = {}; index = 0; render(); focusHeading(); }
@@ -73,7 +77,7 @@ export function mountEvaluation(root, { banks, config, base }) {
     panel.append(heading(t('intro')));
     const modes = el('fieldset', undefined, 'ev-modes');
     modes.append(el('legend', t('chooseMode')));
-    for (const m of ['study','simulation','certification']) {
+    for (const m of modes) {
       const label = el('label', undefined, 'ev-mode' + (mode === m ? ' ev-selected' : ''));
       const input = el('input'); input.type = 'radio'; input.name = uid + '-mode'; input.checked = m === mode;
       input.addEventListener('change', () => { mode = m; render(); root.querySelector('[data-mode="' + m + '"]')?.focus(); });
@@ -89,7 +93,7 @@ export function mountEvaluation(root, { banks, config, base }) {
       const options = [5, 10, 15].filter(n => n < available).map(n => [String(n), String(n)]);
       options.push([String(available), t('chooseCount') + ' (' + available + ')']);
       if (!options.some(o => Number(o[0]) === count)) count = Number(options[0][0]);
-      fields.append(field(t('topic'), select([['all', t('all')],['roe', t('roe')],['ukp', t('ukp')]], topic, v => {
+      fields.append(field(t('topic'), select([['all', t('all')], ...topics.map(topic => [topic, t(topic)])], topic, v => {
         topic = v; count = 5; render(); root.querySelector('[data-topic]')?.focus();
       })), field(t('count'), select(options, count, v => { count = Number(v); })));
       fields.querySelector('select').dataset.topic = '';
@@ -183,7 +187,7 @@ export function mountEvaluation(root, { banks, config, base }) {
     const score = el('div', undefined, 'ev-score');
     score.append(el('small',t('score')), el('strong', result.correct + '/' + result.total),
       el('span', new Intl.NumberFormat(lang,{style:'percent',maximumFractionDigits:1}).format(result.percentage/100)));
-    if (result.passed !== null) score.append(el('strong', t(result.passed ? 'passed':'failed'),result.passed?'ev-pass':'ev-fail'));
+    if (profile.showPass !== false && result.passed !== null) score.append(el('strong', t(result.passed ? 'passed':'failed'),result.passed?'ev-pass':'ev-fail'));
     summary.append(score);
     const stats = el('dl', undefined, 'ev-stats');
     for (const k of ['correct','incorrect','unanswered']) stats.append(el('dt', t(k)),el('dd',String(result[k])));

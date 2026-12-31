@@ -1,0 +1,489 @@
+{
+  "id": "crypts",
+  "schemaVersion": 1,
+  "revision": "1.0.0",
+  "language": "en",
+  "title": "Crypts self-assessment",
+  "questions": [
+    {
+      "id": "crypt-001",
+      "topic": "types",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "types"
+      },
+      "prompt": "Which crypt should you choose to obtain standard equipment materials?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Common"
+        },
+        {
+          "id": "b",
+          "text": "Rare"
+        },
+        {
+          "id": "c",
+          "text": "Epic only"
+        },
+        {
+          "id": "d",
+          "text": "Arena"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Common crypts yield materials for standard equipment."
+    },
+    {
+      "id": "crypt-002",
+      "topic": "types",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "types"
+      },
+      "prompt": "What is the main reward that distinguishes rare crypts?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gems for equipment"
+        },
+        {
+          "id": "b",
+          "text": "Standard materials only"
+        },
+        {
+          "id": "c",
+          "text": "Rage Potions"
+        },
+        {
+          "id": "d",
+          "text": "Clan titles"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Rare crypts provide gems used in equipment."
+    },
+    {
+      "id": "crypt-003",
+      "topic": "types",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "types"
+      },
+      "prompt": "Besides research and Rare Tar, what is required for a rare crypt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A key of the matching level"
+        },
+        {
+          "id": "b",
+          "text": "A key of any level"
+        },
+        {
+          "id": "c",
+          "text": "Epic Tar"
+        },
+        {
+          "id": "d",
+          "text": "A clan title"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "The key must match the crypt level; corresponding Elven Citadels can provide it."
+    },
+    {
+      "id": "crypt-004",
+      "topic": "types",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "types"
+      },
+      "prompt": "Which research unlocks epic crypts initially?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Crypts III"
+        },
+        {
+          "id": "b",
+          "text": "City Walls III"
+        },
+        {
+          "id": "c",
+          "text": "Caravan III"
+        },
+        {
+          "id": "d",
+          "text": "No research"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Epic crypts require Crypts III in the Academy."
+    },
+    {
+      "id": "crypt-005",
+      "topic": "preparation",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "preparation"
+      },
+      "prompt": "Which captain specializes in crypt exploration?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Carter"
+        },
+        {
+          "id": "b",
+          "text": "Stror"
+        },
+        {
+          "id": "c",
+          "text": "Tengel"
+        },
+        {
+          "id": "d",
+          "text": "Doria"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Carter improves exploration efficiency and Tar capacity."
+    },
+    {
+      "id": "crypt-006",
+      "topic": "preparation",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "preparation"
+      },
+      "prompt": "What resource does the Tar Workshop produce for crypts?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Green Tar"
+        },
+        {
+          "id": "b",
+          "text": "Rare Tar keys"
+        },
+        {
+          "id": "c",
+          "text": "Gems"
+        },
+        {
+          "id": "d",
+          "text": "Unique equipment"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "The workshop supplies green Tar and determines storage capacity."
+    },
+    {
+      "id": "crypt-007",
+      "topic": "preparation",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "preparation"
+      },
+      "prompt": "Before launching an expedition, what should you inspect?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Type, level, remaining progress and access requirements"
+        },
+        {
+          "id": "b",
+          "text": "Only your city name"
+        },
+        {
+          "id": "c",
+          "text": "Only the captain portrait"
+        },
+        {
+          "id": "d",
+          "text": "Only the clan's rank"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Checking the actual crypt and your supplies helps you choose a feasible march."
+    },
+    {
+      "id": "crypt-008",
+      "topic": "preparation",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "preparation"
+      },
+      "prompt": "What is the correct approach if you lack Rare Tar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Use a different eligible crypt or replenish Rare Tar"
+        },
+        {
+          "id": "b",
+          "text": "Substitute green Tar"
+        },
+        {
+          "id": "c",
+          "text": "Substitute Epic Tar"
+        },
+        {
+          "id": "d",
+          "text": "Ignore the resource requirement"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "The three Tar categories are not interchangeable."
+    },
+    {
+      "id": "crypt-009",
+      "topic": "efficiency",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "efficiency"
+      },
+      "prompt": "What does reducing exploration cost improve?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tar required for the exploration"
+        },
+        {
+          "id": "b",
+          "text": "The type of crypt reward"
+        },
+        {
+          "id": "c",
+          "text": "The key level"
+        },
+        {
+          "id": "d",
+          "text": "The clan rank"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Cost reduction lowers required Tar, not the reward category."
+    },
+    {
+      "id": "crypt-010",
+      "topic": "efficiency",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "efficiency"
+      },
+      "prompt": "What does exploration efficiency improve?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Progress per march"
+        },
+        {
+          "id": "b",
+          "text": "The type of key required"
+        },
+        {
+          "id": "c",
+          "text": "Clan membership"
+        },
+        {
+          "id": "d",
+          "text": "The type of Tar produced"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Efficiency increases the progress of a march."
+    },
+    {
+      "id": "crypt-011",
+      "topic": "efficiency",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "efficiency"
+      },
+      "prompt": "Does a chance of double exploration guarantee double progress every time?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No, it is probabilistic"
+        },
+        {
+          "id": "b",
+          "text": "Yes, at every level"
+        },
+        {
+          "id": "c",
+          "text": "Yes, when using any captain"
+        },
+        {
+          "id": "d",
+          "text": "Yes, with a rare key"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A chance can grant extra progress, but is not a guarantee."
+    },
+    {
+      "id": "crypt-012",
+      "topic": "efficiency",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "efficiency"
+      },
+      "prompt": "Two runs of the same crypt type and level spend 1,000 Tar each. One advances 50% and the other 80%. Which gains more progress per Tar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The 80% run"
+        },
+        {
+          "id": "b",
+          "text": "The 50% run"
+        },
+        {
+          "id": "c",
+          "text": "They are identical"
+        },
+        {
+          "id": "d",
+          "text": "It is impossible to compare progress per Tar"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "At the same cost, 80% is more progress than 50%. The figures are illustrative."
+    },
+    {
+      "id": "crypt-013",
+      "topic": "clan",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "clan"
+      },
+      "prompt": "What exploration milestone can award a clan gift chest?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Completing a crypt at 100%"
+        },
+        {
+          "id": "b",
+          "text": "Only opening the map"
+        },
+        {
+          "id": "c",
+          "text": "Any 1% progress"
+        },
+        {
+          "id": "d",
+          "text": "Changing a captain's name"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Full crypt completion is one activity that can award a clan gift."
+    },
+    {
+      "id": "crypt-014",
+      "topic": "clan",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "clan"
+      },
+      "prompt": "If your goal is clan gift chests, which plan makes more sense?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prioritize completing feasible crypts"
+        },
+        {
+          "id": "b",
+          "text": "Open many crypts and leave them unfinished"
+        },
+        {
+          "id": "c",
+          "text": "Never collect gifts"
+        },
+        {
+          "id": "d",
+          "text": "Choose crypts only by their appearance"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "A completed crypt meets the completion condition for a possible clan gift."
+    },
+    {
+      "id": "crypt-015",
+      "topic": "clan",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "clan"
+      },
+      "prompt": "What should you compare when planning future runs?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tar spent, progress and travel time"
+        },
+        {
+          "id": "b",
+          "text": "Only the largest level available"
+        },
+        {
+          "id": "c",
+          "text": "Only your name"
+        },
+        {
+          "id": "d",
+          "text": "Only the day of the week"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Comparing similar crypts with actual results helps identify the bottleneck."
+    },
+    {
+      "id": "crypt-016",
+      "topic": "clan",
+      "type": "single-choice",
+      "source": {
+        "document": "crypts",
+        "section": "clan"
+      },
+      "prompt": "Under K344's definitions, are crypts resource tiles?",
+      "options": [
+        {
+          "id": "a",
+          "text": "No"
+        },
+        {
+          "id": "b",
+          "text": "Yes, all of them"
+        },
+        {
+          "id": "c",
+          "text": "Only rare crypts"
+        },
+        {
+          "id": "d",
+          "text": "Only epic crypts"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Do not automatically apply resource-tile protections to crypts; consult the applicable rules."
+    }
+  ]
+}

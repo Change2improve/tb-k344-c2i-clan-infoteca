@@ -1,4 +1,5 @@
 ---
+import '../../styles/evaluation.css';
 import type { Language } from '../../lib/evaluation-ui/helpers.ts';
 interface Props { lang: Language; }
 const { lang } = Astro.props;
@@ -9,7 +10,7 @@ const fallback = {
   fr: 'Activez JavaScript pour utiliser l’évaluation.'
 };
 ---
-<section class="evaluation-app" data-evaluation data-lang={lang}>
+<section class="evaluation-app" data-evaluation="roe-ukp" data-lang={lang}>
   <p>{fallback[lang]}</p>
 </section>
 <script>
@@ -19,63 +20,6 @@ const fallback = {
   import fr from '../../data/evaluation/k344-roe-ukp/fr.json';
   import config from '../../data/evaluation/k344-roe-ukp/certification.json';
   import { mountEvaluation } from '../../lib/evaluation-ui/app.js';
-  document.querySelectorAll<HTMLElement>('[data-evaluation]').forEach(root =>
+  document.querySelectorAll<HTMLElement>('[data-evaluation="roe-ukp"]').forEach(root =>
     mountEvaluation(root, { banks: { en, es, pt, fr }, config, base: import.meta.env.BASE_URL }));
 </script>
-<style is:global>
-  .evaluation-app { border: 1px solid var(--sl-color-gray-5); border-radius: .75rem; padding: clamp(.85rem, 3vw, 1.5rem); margin-block: 1.25rem; color: var(--sl-color-white); background: var(--sl-color-bg); }
-  .evaluation-app :where(p, h2, h3, fieldset, nav, dl) { margin: 0; }
-  .evaluation-app :where(h2,h3) { line-height: 1.3; }
-  .evaluation-app :where(button, select, input, textarea) { font: inherit; }
-  .evaluation-app button, .evaluation-app select, .evaluation-app input[type=text], .evaluation-app textarea { border: 1px solid var(--sl-color-gray-4); color: var(--sl-color-white); background: var(--sl-color-bg); border-radius: .4rem; padding: .55rem .75rem; }
-  .evaluation-app button { cursor: pointer; min-height: 2.5rem; }
-  .evaluation-app button:disabled { opacity: .48; cursor: not-allowed; }
-  .evaluation-app button:not(:disabled):hover { border-color: var(--sl-color-text-accent); }
-  .evaluation-app :focus-visible { outline: 2px solid var(--sl-color-text-accent); outline-offset: 3px; }
-  .evaluation-app .ev-primary { background: var(--sl-color-accent-high); color: var(--sl-color-black); border-color: var(--sl-color-accent-high); font-weight: 650; }
-  .evaluation-app .ev-header { display: flex; justify-content: flex-end; padding-bottom: 1rem; border-bottom: 1px solid var(--sl-color-gray-5); }
-  .evaluation-app .ev-panel { display: grid; gap: .9rem; margin-block: 1rem; min-width: 0; }
-  .evaluation-app form, .evaluation-app .ev-field { display: grid; gap: .6rem; }
-  .evaluation-app .ev-field { font-weight: 600; min-width: 0; }
-  .evaluation-app .ev-field small, .evaluation-app .ev-mode small { display: block; color: var(--sl-color-gray-2); font-weight: 400; line-height: 1.45; }
-  .evaluation-app .ev-fields { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 12rem),1fr)); gap: .75rem; }
-  .evaluation-app fieldset { border: 0; padding: 0; min-width: 0; }
-  .evaluation-app legend { margin-bottom: .5rem; font-weight: 600; }
-  .evaluation-app .ev-modes, .evaluation-app .ev-options { display: grid; gap: .55rem; }
-  .evaluation-app .ev-mode, .evaluation-app .ev-option { display: flex; gap: .7rem; align-items: flex-start; border: 1px solid var(--sl-color-gray-5); border-radius: .5rem; padding: .8rem; cursor: pointer; }
-  .evaluation-app .ev-mode strong { display: block; }
-  .evaluation-app .ev-selected, .evaluation-app .ev-option:has(input:checked) { border-color: var(--sl-color-text-accent); background: var(--sl-color-bg-nav); }
-  .evaluation-app input[type=radio] { accent-color: var(--sl-color-text-accent); margin-block-start: .35rem; flex-shrink: 0; }
-  .evaluation-app .ev-info, .evaluation-app .ev-refs, .evaluation-app .ev-feedback { background: var(--sl-color-bg-nav); border-radius: .5rem; padding: .8rem; }
-  .evaluation-app .ev-refs { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
-  .evaluation-app .ev-refs small { flex-basis: 100%; color: var(--sl-color-gray-2); }
-  .evaluation-app .ev-note { color: var(--sl-color-gray-2); font-size: .85rem; border-top: 1px solid var(--sl-color-gray-5); padding-top: .8rem; }
-  .evaluation-app .ev-question-top, .evaluation-app .ev-actions { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; align-items: center; }
-  .evaluation-app progress { accent-color: var(--sl-color-text-accent); width: 100%; height: .65rem; }
-  .evaluation-app .ev-question-nav { display: flex; flex-wrap: wrap; gap: .35rem; }
-  .evaluation-app .ev-question-nav button { min-width: 2.4rem; padding: .3rem; }
-  .evaluation-app .ev-question-nav button[aria-current] { outline: 2px solid var(--sl-color-text-accent); outline-offset: 1px; }
-  .evaluation-app .ev-done { background: var(--sl-color-bg-nav); font-weight: bold; border-color: var(--sl-color-text-accent); }
-  .evaluation-app .ev-topic { font-size: .85rem; color: var(--sl-color-text-accent); font-weight: 650; }
-  .evaluation-app .ev-prompt { font-size: 1.1rem; line-height: 1.5; font-weight: 600; }
-  .evaluation-app .ev-feedback { border-inline-start: 4px solid; display: grid; gap: .45rem; }
-  .evaluation-app .ev-good { border-color: #39966b !important; }
-  .evaluation-app .ev-bad { border-color: #c65a51 !important; }
-  .evaluation-app .ev-pass { color: var(--sl-color-green-high); }
-  .evaluation-app .ev-fail, .evaluation-app .ev-error { color: var(--sl-color-red-high); }
-  .evaluation-app .ev-error:empty { display: none; }
-  .evaluation-app .ev-summary { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 10rem),1fr)); gap: 1rem; align-items: center; background: var(--sl-color-bg-nav); padding: 1rem; border-radius: .5rem; }
-  .evaluation-app .ev-score { display: grid; gap: .1rem; }
-  .evaluation-app .ev-score > strong:first-of-type { font-size: 2.4rem; line-height: 1.15; }
-  .evaluation-app .ev-stats { display: grid; grid-template-columns: 1fr auto; gap: .35rem .7rem; }
-  .evaluation-app .ev-stats dd { margin: 0; font-weight: bold; text-align: end; }
-  .evaluation-app .ev-topic-score { display: grid; grid-template-columns: 1fr auto; gap: .25rem .5rem; }
-  .evaluation-app .ev-topic-score progress { grid-column: 1/-1; }
-  .evaluation-app .ev-review { border: 1px solid var(--sl-color-gray-5); border-radius: .4rem; padding: .7rem; }
-  .evaluation-app .ev-review summary { cursor: pointer; }
-  .evaluation-app .ev-review .ev-feedback { margin-top: .7rem; }
-  .evaluation-app textarea { width: 100%; resize: vertical; font-family: var(--sl-font-mono); font-size: .85rem; overflow-wrap: anywhere; }
-  .evaluation-app .ev-quiet { justify-self: start; }
-  .evaluation-app .ev-sr { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; white-space: nowrap; }
-  @media (max-width: 480px) { .evaluation-app .ev-header { justify-content: stretch; } .evaluation-app .ev-header label { width: 100%; } .evaluation-app .ev-actions button { flex: 1 1 7rem; } }
-</style>
