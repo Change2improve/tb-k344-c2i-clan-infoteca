@@ -1,0 +1,16 @@
+{
+  "id": "k344-roe-ukp-certification",
+  "schemaVersion": 1,
+  "bankId": "k344-roe-ukp",
+  "bankRevision": "1.0.0",
+  "questionCount": 5,
+  "topicQuotas": {
+    "roe": 3,
+    "ukp": 2
+  },
+  "minimumCorrect": 4,
+  "timeLimitSeconds": null,
+  "allowReferenceMaterial": true,
+  "shuffleQuestions": true,
+  "shuffleOptions": true
+}

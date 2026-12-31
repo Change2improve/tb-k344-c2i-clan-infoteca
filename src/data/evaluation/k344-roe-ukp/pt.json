@@ -1,0 +1,1359 @@
+{
+  "id": "k344-roe-ukp",
+  "schemaVersion": 1,
+  "revision": "1.0.0",
+  "language": "pt",
+  "title": "Certificação C2i RoE e UKP",
+  "questions": [
+    {
+      "id": "roe-001",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "Intro"
+      },
+      "prompt": "O que um clã deve incluir em sua descrição para reconhecer as RoE do K344?",
+      "options": [
+        {
+          "id": "roe-001-1",
+          "text": "K344"
+        },
+        {
+          "id": "roe-001-2",
+          "text": "ROE344"
+        },
+        {
+          "id": "roe-001-3",
+          "text": "Senate344"
+        },
+        {
+          "id": "roe-001-4",
+          "text": "O nome do Rei"
+        }
+      ],
+      "correctOptionId": "roe-001-2",
+      "explanation": "As RoE exigem ROE344 na descrição do clã. Essa não é a única condição para a proteção; a seção 9 também regula a localização das cidades."
+    },
+    {
+      "id": "roe-002",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "1.1"
+      },
+      "prompt": "Durante quais eventos os ataques PvP comuns são geralmente permitidos pelas RoE do K344, observadas as exceções?",
+      "options": [
+        {
+          "id": "roe-002-1",
+          "text": "A qualquer momento se ambos os jogadores pertencerem a clãs"
+        },
+        {
+          "id": "roe-002-2",
+          "text": "Somente durante Clash of Thrones"
+        },
+        {
+          "id": "roe-002-3",
+          "text": "Somente durante os eventos PvP oficiais listados nas RoE"
+        },
+        {
+          "id": "roe-002-4",
+          "text": "Sempre que a regra de 50% de poder for cumprida"
+        }
+      ],
+      "correctOptionId": "roe-002-3",
+      "explanation": "Os eventos listados são Clash of Thrones, Ruthless Slaughter, Thirst for Battle e Conqueror’s Revival. As demais disposições, incluindo a restrição durante KvK, continuam aplicáveis."
+    },
+    {
+      "id": "roe-003",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "1.2"
+      },
+      "prompt": "Segundo a regra geral de 50% de poder, se um atacante tem 100M de poder, qual é o poder mínimo que o alvo deve ter?",
+      "options": [
+        {
+          "id": "roe-003-1",
+          "text": "25M"
+        },
+        {
+          "id": "roe-003-2",
+          "text": "40M"
+        },
+        {
+          "id": "roe-003-3",
+          "text": "50M"
+        },
+        {
+          "id": "roe-003-4",
+          "text": "75M"
+        }
+      ],
+      "correctOptionId": "roe-003-3",
+      "explanation": "Segundo a regra geral, o alvo deve ter pelo menos metade do poder do atacante."
+    },
+    {
+      "id": "roe-004",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "1.3"
+      },
+      "prompt": "O que acontece com a regra de 50% de poder quando um jogador do Top 50 ataca diretamente outro jogador do Top 50?",
+      "options": [
+        {
+          "id": "roe-004-1",
+          "text": "Ela sempre se aplica, sem exceção"
+        },
+        {
+          "id": "roe-004-2",
+          "text": "Ela não se aplica a esse ataque direto"
+        },
+        {
+          "id": "roe-004-3",
+          "text": "É substituída por uma regra de 25%"
+        },
+        {
+          "id": "roe-004-4",
+          "text": "Só deixa de se aplicar com autorização do Rei"
+        }
+      ],
+      "correctOptionId": "roe-004-2",
+      "explanation": "A exceção do Top 50 se aplica aos ataques diretos entre jogadores do Top 50, não a portais nem a reforços ofensivos."
+    },
+    {
+      "id": "roe-005",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "1.4"
+      },
+      "prompt": "Qual requisito de poder os reforços ofensivos devem cumprir?",
+      "options": [
+        {
+          "id": "roe-005-1",
+          "text": "Nenhum"
+        },
+        {
+          "id": "roe-005-2",
+          "text": "Somente o líder do ataque deve cumprir a regra de 50%"
+        },
+        {
+          "id": "roe-005-3",
+          "text": "Cada participante deve cumprir individualmente a regra de 50%"
+        },
+        {
+          "id": "roe-005-4",
+          "text": "Devem ter mais poder que o defensor"
+        }
+      ],
+      "correctOptionId": "roe-005-3",
+      "explanation": "Cada participante dos reforços ofensivos deve cumprir individualmente o requisito de 50% de poder."
+    },
+    {
+      "id": "roe-006",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "1.5"
+      },
+      "prompt": "Quais restrições de poder se aplicam aos reforços defensivos?",
+      "options": [
+        {
+          "id": "roe-006-1",
+          "text": "Devem cumprir a regra de 50%"
+        },
+        {
+          "id": "roe-006-2",
+          "text": "Devem ter pelo menos o mesmo poder que o atacante"
+        },
+        {
+          "id": "roe-006-3",
+          "text": "Não têm restrições de poder"
+        },
+        {
+          "id": "roe-006-4",
+          "text": "Somente jogadores do Top 50 podem participar"
+        }
+      ],
+      "correctOptionId": "roe-006-3",
+      "explanation": "Segundo a seção 1.5, os reforços defensivos não têm restrições de poder."
+    },
+    {
+      "id": "roe-007",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "1.7"
+      },
+      "prompt": "Após sofrer um ataque, qual direito de contra-ataque o jogador atacado tem segundo as RoE do K344?",
+      "options": [
+        {
+          "id": "roe-007-1",
+          "text": "Nenhum, se tiver menos de 50% do poder do atacante"
+        },
+        {
+          "id": "roe-007-2",
+          "text": "Um contra-ataque contra o atacante principal e cada reforço ofensivo, independentemente do poder"
+        },
+        {
+          "id": "roe-007-3",
+          "text": "Ataques ilimitados por 24 horas"
+        },
+        {
+          "id": "roe-007-4",
+          "text": "Só pode contra-atacar o líder do clã inimigo"
+        }
+      ],
+      "correctOptionId": "roe-007-2",
+      "explanation": "O jogador atacado tem direito a um contra-ataque contra o atacante principal e cada reforço ofensivo, independentemente do poder; os atacantes originais não têm direito a outro ataque. O relatório da batalha original deve ser apresentado como prova."
+    },
+    {
+      "id": "roe-008",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "1.8"
+      },
+      "prompt": "É permitido usar Faron como herói para influenciar ou alterar os resultados das votações durante Clash of Thrones?",
+      "options": [
+        {
+          "id": "roe-008-1",
+          "text": "Sim, sempre"
+        },
+        {
+          "id": "roe-008-2",
+          "text": "Sim, se o jogador estiver no Top 50"
+        },
+        {
+          "id": "roe-008-3",
+          "text": "Somente com autorização do Rei"
+        },
+        {
+          "id": "roe-008-4",
+          "text": "Não, é proibido"
+        }
+      ],
+      "correctOptionId": "roe-008-4",
+      "explanation": "A seção 1.8 proíbe expressamente o uso de Faron para essa finalidade durante Clash of Thrones."
+    },
+    {
+      "id": "roe-009",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "2.1"
+      },
+      "prompt": "O que as RoE estabelecem sobre ataques a edifícios do clã, incluindo o Capitólio e os fortes do clã?",
+      "options": [
+        {
+          "id": "roe-009-1",
+          "text": "Podem ser atacados durante Clash of Thrones"
+        },
+        {
+          "id": "roe-009-2",
+          "text": "Somente jogadores do Top 50 podem atacá-los"
+        },
+        {
+          "id": "roe-009-3",
+          "text": "É proibido atacá-los"
+        },
+        {
+          "id": "roe-009-4",
+          "text": "Podem ser atacados se não houver tropas dentro"
+        }
+      ],
+      "correctOptionId": "roe-009-3",
+      "explanation": "As RoE proíbem ataques a edifícios de clãs, incluindo Capitólios e fortes."
+    },
+    {
+      "id": "roe-010",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "3.1–3.2"
+      },
+      "prompt": "Segundo a regra comum de portais das RoE do K344, fora de KvK, quando um portal de evento não hostil pode ser atacado, observadas as demais restrições aplicáveis?",
+      "options": [
+        {
+          "id": "roe-010-1",
+          "text": "Enquanto o evento está ativo"
+        },
+        {
+          "id": "roe-010-2",
+          "text": "Quando o evento termina, no reinício"
+        },
+        {
+          "id": "roe-010-3",
+          "text": "Somente 24 horas após o reinício"
+        },
+        {
+          "id": "roe-010-4",
+          "text": "Nunca"
+        }
+      ],
+      "correctOptionId": "roe-010-2",
+      "explanation": "A regra local protege portais de eventos ativos, salvo se forem hostis. A seção 3.2 permite atacar portais de eventos após o término do evento. Esta pergunta trata das RoE do K344, não da proteção entre reinos do UKP; outras restrições, como a seção 3.4, continuam aplicáveis."
+    },
+    {
+      "id": "roe-011",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "Definitions; 3.3"
+      },
+      "prompt": "Segundo as RoE do K344, o que acontece com um portal de onde partiu um ataque contra seu clã?",
+      "options": [
+        {
+          "id": "roe-011-1",
+          "text": "Torna-se hostil e pode ser atacado e fechado por qualquer pessoa, independentemente da propriedade ou das restrições de poder"
+        },
+        {
+          "id": "roe-011-2",
+          "text": "Permanece protegido até o fim do próximo evento"
+        },
+        {
+          "id": "roe-011-3",
+          "text": "Somente o jogador atacado pode atacá-lo"
+        },
+        {
+          "id": "roe-011-4",
+          "text": "Somente o proprietário do território pode fechá-lo"
+        }
+      ],
+      "correctOptionId": "roe-011-1",
+      "explanation": "Um portal de onde partiu um ataque contra seu clã é hostil, mesmo que seu proprietário não tenha realizado o ataque original. A seção 3.3 elimina restrições de propriedade e de poder."
+    },
+    {
+      "id": "roe-012",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "4.1–4.2"
+      },
+      "prompt": "Um terreno de recursos naturais está localizado no território de um clã. A quem pertence?",
+      "options": [
+        {
+          "id": "roe-012-1",
+          "text": "Ao primeiro jogador que chegar"
+        },
+        {
+          "id": "roe-012-2",
+          "text": "Ao clã proprietário do território"
+        },
+        {
+          "id": "roe-012-3",
+          "text": "Ao jogador com maior poder"
+        },
+        {
+          "id": "roe-012-4",
+          "text": "A qualquer jogador do reino 344"
+        }
+      ],
+      "correctOptionId": "roe-012-2",
+      "explanation": "Terrenos de recursos naturais no território de um clã pertencem a esse clã. É necessária sua autorização antes de atacar, ocupar ou coletar recursos nesses terrenos."
+    },
+    {
+      "id": "roe-013",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "4.3"
+      },
+      "prompt": "A quem pertence um terreno de recursos criado por um jogador?",
+      "options": [
+        {
+          "id": "roe-013-1",
+          "text": "Ao clã cujo território esteja mais próximo"
+        },
+        {
+          "id": "roe-013-2",
+          "text": "Ao primeiro jogador que chegar"
+        },
+        {
+          "id": "roe-013-3",
+          "text": "Ao seu criador, dentro ou fora do território do clã"
+        },
+        {
+          "id": "roe-013-4",
+          "text": "Ao Rei"
+        }
+      ],
+      "correctOptionId": "roe-013-3",
+      "explanation": "Terrenos de recursos criados por jogadores pertencem ao seu criador, cuja autorização é necessária para ocupá-los ou coletar recursos."
+    },
+    {
+      "id": "roe-014",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "4.4"
+      },
+      "prompt": "Um terreno de recursos naturais desocupado está fora de todos os territórios de clãs. Dois jogadores marcham em sua direção. Quem tem o direito de coletar?",
+      "options": [
+        {
+          "id": "roe-014-1",
+          "text": "O jogador que enviou a marcha primeiro"
+        },
+        {
+          "id": "roe-014-2",
+          "text": "O jogador com maior poder"
+        },
+        {
+          "id": "roe-014-3",
+          "text": "O primeiro jogador que chegar ao terreno"
+        },
+        {
+          "id": "roe-014-4",
+          "text": "O jogador do maior clã"
+        }
+      ],
+      "correctOptionId": "roe-014-3",
+      "explanation": "A prioridade nesses terrenos é determinada pela ordem de chegada, não pela hora de partida nem pelo poder. O jogador pode coletar até sair voluntariamente ou até o terreno se esgotar."
+    },
+    {
+      "id": "roe-015",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "4.5"
+      },
+      "prompt": "O que pode acontecer a um jogador que ocupa ilegalmente um terreno de recursos segundo as RoE?",
+      "options": [
+        {
+          "id": "roe-015-1",
+          "text": "Pode ser atacado sem restrições de poder"
+        },
+        {
+          "id": "roe-015-2",
+          "text": "Não pode ser atacado até o próximo reinício"
+        },
+        {
+          "id": "roe-015-3",
+          "text": "Só pode receber uma advertência"
+        },
+        {
+          "id": "roe-015-4",
+          "text": "Somente o clã proprietário pode atacá-lo"
+        }
+      ],
+      "correctOptionId": "roe-015-1",
+      "explanation": "A seção 4.5 permite atacar ocupantes ilegais sem restrições de poder, observadas as demais regras aplicáveis."
+    },
+    {
+      "id": "roe-016",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "5.1–5.2"
+      },
+      "prompt": "Antes de atacar uma cidade para coletar o excesso de lingotes de ouro, quando a coleta de impostos é permitida, o que o atacante deve fazer?",
+      "options": [
+        {
+          "id": "roe-016-1",
+          "text": "Pedir autorização ao Rei"
+        },
+        {
+          "id": "roe-016-2",
+          "text": "Espionar a cidade e obter um relatório de espionagem como prova"
+        },
+        {
+          "id": "roe-016-3",
+          "text": "Esperar o próximo evento PvP"
+        },
+        {
+          "id": "roe-016-4",
+          "text": "Enviar um aviso com 24 horas de antecedência"
+        }
+      ],
+      "correctOptionId": "roe-016-2",
+      "explanation": "O relatório de espionagem deve demonstrar que a cidade ultrapassa seu limite protegido de lingotes de ouro. A coleta de impostos contra jogadores do K344 é proibida durante KvK segundo a seção 10.1."
+    },
+    {
+      "id": "roe-017",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "6.2–6.3"
+      },
+      "prompt": "Quantos senadores devem apoiar uma proposta de alteração das RoE antes que ela deva ser submetida à votação?",
+      "options": [
+        {
+          "id": "roe-017-1",
+          "text": "3"
+        },
+        {
+          "id": "roe-017-2",
+          "text": "5"
+        },
+        {
+          "id": "roe-017-3",
+          "text": "10"
+        },
+        {
+          "id": "roe-017-4",
+          "text": "51"
+        }
+      ],
+      "correctOptionId": "roe-017-3",
+      "explanation": "Pelo menos 10 senadores devem apoiar uma proposta antes de ela ser submetida à votação. O limite de 51 votos se refere à aprovação antecipada, não à apresentação da proposta."
+    },
+    {
+      "id": "roe-018",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "7.1"
+      },
+      "prompt": "Qual é o primeiro passo que um jogador deve dar se quiser contestar um ataque?",
+      "options": [
+        {
+          "id": "roe-018-1",
+          "text": "Apresentar o caso diretamente ao Tribunal"
+        },
+        {
+          "id": "roe-018-2",
+          "text": "Contatar o jogador acusado por mensagem privada e tentar resolver o incidente"
+        },
+        {
+          "id": "roe-018-3",
+          "text": "Contatar diretamente o Rei"
+        },
+        {
+          "id": "roe-018-4",
+          "text": "Contra-atacar antes de apresentar a reclamação"
+        }
+      ],
+      "correctOptionId": "roe-018-2",
+      "explanation": "O reclamante deve primeiro contatar o acusado por mensagem privada e empenhar-se em resolver a disputa."
+    },
+    {
+      "id": "roe-019",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "7.9"
+      },
+      "prompt": "Como é composto o Tribunal do reino 344 segundo as RoE?",
+      "options": [
+        {
+          "id": "roe-019-1",
+          "text": "O Rei e quatro senadores escolhidos aleatoriamente"
+        },
+        {
+          "id": "roe-019-2",
+          "text": "Cinco membros do Senado representando os cinco maiores clãs representados no Senado, mais o Questor como juiz"
+        },
+        {
+          "id": "roe-019-3",
+          "text": "Todos os líderes de clãs"
+        },
+        {
+          "id": "roe-019-4",
+          "text": "Cinco jogadores nomeados exclusivamente pelo Rei"
+        }
+      ],
+      "correctOptionId": "roe-019-2",
+      "explanation": "O Tribunal é composto por cinco membros do Senado dos cinco maiores clãs nele representados e um juiz, o Questor, nomeado pelo Rei."
+    },
+    {
+      "id": "roe-020",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "8.2"
+      },
+      "prompt": "Se um senador for acusado de abusar repetidamente do chat do Senado ou de votação, o que pode acontecer?",
+      "options": [
+        {
+          "id": "roe-020-1",
+          "text": "Qualquer líder de clã pode removê-lo automaticamente"
+        },
+        {
+          "id": "roe-020-2",
+          "text": "É realizada uma votação e, se mais de 50% dos votos emitidos em 24 horas apoiarem sua remoção, ele poderá ser removido do chat"
+        },
+        {
+          "id": "roe-020-3",
+          "text": "Perde automaticamente sua vaga no Senado por um ano"
+        },
+        {
+          "id": "roe-020-4",
+          "text": "Somente o Rei pode puni-lo, sem necessidade de votação"
+        }
+      ],
+      "correctOptionId": "roe-020-2",
+      "explanation": "A votação prevista pode resultar na remoção do chat e na perda dos direitos de proposta e voto até que o senador conquiste sua vaga novamente no próximo CoT."
+    },
+    {
+      "id": "roe-021",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "1.6"
+      },
+      "prompt": "Um ataque com reforços ofensivos viola as RoE. Quem compartilha a responsabilidade?",
+      "options": [
+        {
+          "id": "roe-021-1",
+          "text": "Somente o defensor"
+        },
+        {
+          "id": "roe-021-2",
+          "text": "Somente o atacante principal"
+        },
+        {
+          "id": "roe-021-3",
+          "text": "Somente o participante dos reforços com maior poder"
+        },
+        {
+          "id": "roe-021-4",
+          "text": "O atacante principal e os participantes dos reforços ofensivos"
+        }
+      ],
+      "correctOptionId": "roe-021-4",
+      "explanation": "A seção 1.6 estabelece a responsabilidade compartilhada do líder do ataque e dos participantes dos reforços ofensivos pelas violações."
+    },
+    {
+      "id": "roe-022",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "3.4"
+      },
+      "prompt": "Segundo as RoE do K344, um portal não hostil está localizado no território de um clã. Ele pode ser atacado?",
+      "options": [
+        {
+          "id": "roe-022-1",
+          "text": "Sim, se o atacante cumprir a regra de 50% de poder"
+        },
+        {
+          "id": "roe-022-2",
+          "text": "Não, é protegido pela seção 3.4"
+        },
+        {
+          "id": "roe-022-3",
+          "text": "Sim, se o proprietário do portal estiver offline"
+        },
+        {
+          "id": "roe-022-4",
+          "text": "Sim, se o atacante estiver no Top 50"
+        }
+      ],
+      "correctOptionId": "roe-022-2",
+      "explanation": "As RoE locais proíbem ataques a portais não hostis situados no território de um clã."
+    },
+    {
+      "id": "roe-023",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "5.2"
+      },
+      "prompt": "Quanto tempo o jogador atacado tem para contestar a coleta de impostos segundo a regra específica de lingotes de ouro?",
+      "options": [
+        {
+          "id": "roe-023-1",
+          "text": "12 horas"
+        },
+        {
+          "id": "roe-023-2",
+          "text": "24 horas"
+        },
+        {
+          "id": "roe-023-3",
+          "text": "72 horas"
+        },
+        {
+          "id": "roe-023-4",
+          "text": "48 horas"
+        }
+      ],
+      "correctOptionId": "roe-023-4",
+      "explanation": "A disposição específica sobre coleta de impostos concede ao jogador atacado 48 horas a partir do ataque para contestá-lo."
+    },
+    {
+      "id": "roe-024",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "6.3"
+      },
+      "prompt": "Uma proposta de alteração das RoE recebe 51 votos a favor antes do fim do período de votação de 24 horas. O que a seção 6.3 estabelece?",
+      "options": [
+        {
+          "id": "roe-024-1",
+          "text": "Deve esperar o próximo Clash of Thrones"
+        },
+        {
+          "id": "roe-024-2",
+          "text": "É rejeitada a menos que todos os senadores concordem"
+        },
+        {
+          "id": "roe-024-3",
+          "text": "É aprovada sem esperar o fim do período de votação"
+        },
+        {
+          "id": "roe-024-4",
+          "text": "Apenas atende aos requisitos para ser submetida à votação"
+        }
+      ],
+      "correctOptionId": "roe-024-3",
+      "explanation": "Uma alteração é aprovada com mais da metade dos votos emitidos ao fim das 24 horas ou com 51 votos a favor antes do fim desse período."
+    },
+    {
+      "id": "roe-025",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "7.1"
+      },
+      "prompt": "Segundo o procedimento geral de disputas (não o prazo especial de coleta de impostos), em quanto tempo as disputas e solicitações de compensação devem ser apresentadas?",
+      "options": [
+        {
+          "id": "roe-025-1",
+          "text": "24 horas após o ataque"
+        },
+        {
+          "id": "roe-025-2",
+          "text": "48 horas após o ataque"
+        },
+        {
+          "id": "roe-025-3",
+          "text": "Sete dias após o ataque"
+        },
+        {
+          "id": "roe-025-4",
+          "text": "Não há prazo"
+        }
+      ],
+      "correctOptionId": "roe-025-1",
+      "explanation": "A seção 7.1 estabelece um prazo geral de 24 horas. O prazo específico para contestar a coleta de impostos é de 48 horas segundo a seção 5.2."
+    },
+    {
+      "id": "roe-026",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "7.5"
+      },
+      "prompt": "Qual é a taxa total do Tribunal segundo as RoE quando é concedida prata como compensação?",
+      "options": [
+        {
+          "id": "roe-026-1",
+          "text": "5% da prata concedida"
+        },
+        {
+          "id": "roe-026-2",
+          "text": "10% da prata concedida, pagos além da compensação"
+        },
+        {
+          "id": "roe-026-3",
+          "text": "10% do poder do acusado"
+        },
+        {
+          "id": "roe-026-4",
+          "text": "Um valor fixo de 100.000 de prata"
+        }
+      ],
+      "correctOptionId": "roe-026-2",
+      "explanation": "O jogador responsável paga uma taxa total equivalente a 10% da prata concedida, além da compensação, dividida igualmente entre os membros participantes do Tribunal."
+    },
+    {
+      "id": "roe-027",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "9.1; 9.5–9.7"
+      },
+      "prompt": "Uma cidade se desloca para mais de seis terrenos de distância do território de seu clã em condições normais, sem a exceção por perda de um forte e fora de CoT ou KvK. Ela mantém a proteção das RoE?",
+      "options": [
+        {
+          "id": "roe-027-1",
+          "text": "Sim, porque pertence a um clã que exibe ROE344"
+        },
+        {
+          "id": "roe-027-2",
+          "text": "Sim, se retornar antes do reinício"
+        },
+        {
+          "id": "roe-027-3",
+          "text": "Não, a cidade está fora da área de localização protegida"
+        },
+        {
+          "id": "roe-027-4",
+          "text": "Sim, se o jogador tiver concluído a certificação C2i"
+        }
+      ],
+      "correctOptionId": "roe-027-3",
+      "explanation": "Cidades fora do território do clã normalmente perdem a proteção, mesmo temporariamente. Neste caso, estão excluídas a margem de seis terrenos e as exceções de CoT, KvK e perda de forte."
+    },
+    {
+      "id": "roe-028",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "9.3–9.4"
+      },
+      "prompt": "Mudar uma cidade para fora do território do clã isenta seu jogador de cumprir as RoE?",
+      "options": [
+        {
+          "id": "roe-028-1",
+          "text": "Sim, até retornar ao território"
+        },
+        {
+          "id": "roe-028-2",
+          "text": "Sim, mas somente em relação às regras de recursos"
+        },
+        {
+          "id": "roe-028-3",
+          "text": "Sim, se não tiver um teletransportador"
+        },
+        {
+          "id": "roe-028-4",
+          "text": "Não, os membros do clã continuam sujeitos às RoE e às suas responsabilidades"
+        }
+      ],
+      "correctOptionId": "roe-028-4",
+      "explanation": "Estar fora do território não elimina as obrigações dos membros perante as RoE. Retornar também não elimina violações anteriores nem obrigações de compensação."
+    },
+    {
+      "id": "roe-029",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "10.1"
+      },
+      "prompt": "Durante KvK, quais ataques contra jogadores e clãs dentro do K344 são permitidos pela seção 10.1, mesmo que coincida com um evento PvP oficial?",
+      "options": [
+        {
+          "id": "roe-029-1",
+          "text": "Somente ataques PvP comuns"
+        },
+        {
+          "id": "roe-029-2",
+          "text": "Somente a coleta de impostos"
+        },
+        {
+          "id": "roe-029-3",
+          "text": "Nenhum, incluindo ataques para coletar impostos"
+        },
+        {
+          "id": "roe-029-4",
+          "text": "Somente ataques de jogadores do Top 50"
+        }
+      ],
+      "correctOptionId": "roe-029-3",
+      "explanation": "A seção 10.1 proíbe ataques contra jogadores e clãs dentro do K344 durante KvK, incluindo a coleta de impostos, mesmo que coincida com um evento PvP oficial."
+    },
+    {
+      "id": "roe-030",
+      "topic": "roe",
+      "type": "single-choice",
+      "source": {
+        "document": "roe",
+        "section": "10.2"
+      },
+      "prompt": "Que expressão as RoE do K344 exigem que os clãs exibam na primeira linha da descrição, junto a ROE344, para reconhecer o UKP?",
+      "options": [
+        {
+          "id": "roe-030-1",
+          "text": "Respect UKP"
+        },
+        {
+          "id": "roe-030-2",
+          "text": "Respect CoT"
+        },
+        {
+          "id": "roe-030-3",
+          "text": "K344 Only"
+        },
+        {
+          "id": "roe-030-4",
+          "text": "Senate Approved"
+        }
+      ],
+      "correctOptionId": "roe-030-1",
+      "explanation": "As RoE do K344 especificam Respect UKP junto a ROE344. O próprio texto do UKP exige UKP na primeira linha."
+    },
+    {
+      "id": "ukp-001",
+      "topic": "ukp",
+      "type": "single-choice",
+      "source": {
+        "document": "ukp",
+        "section": "1.1"
+      },
+      "prompt": "Quais reinos são mencionados como signatários no documento do UKP publicado na Infoteca?",
+      "options": [
+        {
+          "id": "ukp-001-1",
+          "text": "Somente 344 e 345"
+        },
+        {
+          "id": "ukp-001-2",
+          "text": "344, 345, 346 e 347"
+        },
+        {
+          "id": "ukp-001-3",
+          "text": "Todos os reinos de Total Battle"
+        },
+        {
+          "id": "ukp-001-4",
+          "text": "344, 346 e 348"
+        }
+      ],
+      "correctOptionId": "ukp-001-2",
+      "explanation": "A seção 1.1 do UKP menciona os reinos 344, 345, 346 e 347."
+    },
+    {
+      "id": "ukp-002",
+      "topic": "ukp",
+      "type": "single-choice",
+      "source": {
+        "document": "ukp",
+        "section": "1.1"
+      },
+      "prompt": "Segundo o próprio texto do UKP, onde um clã deve exibir UKP para reconhecer a aceitação do pacto?",
+      "options": [
+        {
+          "id": "ukp-002-1",
+          "text": "Em seu chat privado de diplomacia"
+        },
+        {
+          "id": "ukp-002-2",
+          "text": "No nome de jogador de cada membro"
+        },
+        {
+          "id": "ukp-002-3",
+          "text": "Na primeira linha da descrição do clã"
+        },
+        {
+          "id": "ukp-002-4",
+          "text": "Somente na mensagem do dia"
+        }
+      ],
+      "correctOptionId": "ukp-002-3",
+      "explanation": "O pacto exige UKP na primeira linha da descrição do clã. A regra local 10.2 do K344 utiliza a expressão Respect UKP junto a ROE344."
+    },
+    {
+      "id": "ukp-003",
+      "topic": "ukp",
+      "type": "single-choice",
+      "source": {
+        "document": "ukp",
+        "section": "1.2"
+      },
+      "prompt": "Um jogador quer espionar um forte pertencente a outro reino do UKP sem autorização do Rei. Isso é permitido?",
+      "options": [
+        {
+          "id": "ukp-003-1",
+          "text": "Sim, espionar não é atacar"
+        },
+        {
+          "id": "ukp-003-2",
+          "text": "Sim, se o forte não contiver tropas"
+        },
+        {
+          "id": "ukp-003-3",
+          "text": "Sim, se o poder do jogador for baixo"
+        },
+        {
+          "id": "ukp-003-4",
+          "text": "Não, é proibido espionar fortes protegidos"
+        }
+      ],
+      "correctOptionId": "ukp-003-4",
+      "explanation": "A seção 1.2 proíbe expressamente tanto atacar quanto espionar fortes pertencentes a outros reinos, salvo autorização do Rei."
+    },
+    {
+      "id": "ukp-004",
+      "topic": "ukp",
+      "type": "single-choice",
+      "source": {
+        "document": "ukp",
+        "section": "1.2"
+      },
+      "prompt": "Um portal comemorativo pertence a outro reino do UKP. Que proteção a seção 1.2 oferece?",
+      "options": [
+        {
+          "id": "ukp-004-1",
+          "text": "Não deve ser atacado nem espionado, salvo autorização do Rei"
+        },
+        {
+          "id": "ukp-004-2",
+          "text": "Somente ataques são proibidos; espionagem sempre é permitida"
+        },
+        {
+          "id": "ukp-004-3",
+          "text": "Somente a espionagem por jogadores do Top 50 é proibida"
+        },
+        {
+          "id": "ukp-004-4",
+          "text": "Não tem proteção segundo o UKP"
+        }
+      ],
+      "correctOptionId": "ukp-004-1",
+      "explanation": "Portais comemorativos estão entre os elementos protegidos contra ataques e espionagem."
+    },
+    {
+      "id": "ukp-005",
+      "topic": "ukp",
+      "type": "single-choice",
+      "source": {
+        "document": "ukp",
+        "section": "1.2"
+      },
+      "prompt": "Recursos criados por jogadores de outro reino do UKP estão cobertos pela proteção da seção 1.2?",
+      "options": [
+        {
+          "id": "ukp-005-1",
+          "text": "Não, somente as cidades são protegidas"
+        },
+        {
+          "id": "ukp-005-2",
+          "text": "Sim, recursos criados por jogadores estão expressamente incluídos"
+        },
+        {
+          "id": "ukp-005-3",
+          "text": "Sim, mas somente minas de ouro dentro do território de um clã"
+        },
+        {
+          "id": "ukp-005-4",
+          "text": "Não, recursos sempre podem ser atacados"
+        }
+      ],
+      "correctOptionId": "ukp-005-2",
+      "explanation": "A seção 1.2 inclui expressamente os recursos criados por jogadores entre os elementos protegidos."
+    },
+    {
+      "id": "ukp-006",
+      "topic": "ukp",
+      "type": "single-choice",
+      "source": {
+        "document": "ukp",
+        "section": "1.2"
+      },
+      "prompt": "Quem pode autorizar uma exceção às restrições de atacar ou espionar edifícios de clãs, fortes, portais comemorativos e recursos criados por jogadores protegidos pela seção 1.2?",
+      "options": [
+        {
+          "id": "ukp-006-1",
+          "text": "Qualquer membro do clã"
+        },
+        {
+          "id": "ukp-006-2",
+          "text": "Qualquer jogador atacante"
+        },
+        {
+          "id": "ukp-006-3",
+          "text": "O Rei"
+        },
+        {
+          "id": "ukp-006-4",
+          "text": "Qualquer jogador com maior poder"
+        }
+      ],
+      "correctOptionId": "ukp-006-3",
+      "explanation": "A seção 1.2 determina que essas ações são proibidas, salvo autorização do Rei."
+    },
+    {
+      "id": "ukp-007",
+      "topic": "ukp",
+      "type": "single-choice",
+      "source": {
+        "document": "ukp",
+        "section": "1.3"
+      },
+      "prompt": "Um jogador de outro reino do UKP quer espionar um portal de evento não hostil fora de KvK. O que o UKP estabelece?",
+      "options": [
+        {
+          "id": "ukp-007-1",
+          "text": "A espionagem é permitida, mas ataques não"
+        },
+        {
+          "id": "ukp-007-2",
+          "text": "A espionagem é permitida após obter um relatório de batalha"
+        },
+        {
+          "id": "ukp-007-3",
+          "text": "A espionagem é permitida se o jogador estiver no Top 50"
+        },
+        {
+          "id": "ukp-007-4",
+          "text": "Portais de eventos são protegidos tanto contra espionagem quanto contra ataques fora de KvK"
+        }
+      ],
+      "correctOptionId": "ukp-007-4",
+      "explanation": "A seção 1.3 alterada protege expressamente portais de eventos contra ataques e espionagem fora de KvK."
+    },
+    {
+      "id": "ukp-008",
+      "topic": "ukp",
+      "type": "single-choice",
+      "source": {
+        "document": "ukp",
+        "section": "1.3"
+      },
+      "prompt": "Durante KvK, o que acontece com a proteção que o UKP atribui especificamente aos portais de eventos?",
+      "options": [
+        {
+          "id": "ukp-008-1",
+          "text": "É suspensa e os portais de eventos podem ser atacados"
+        },
+        {
+          "id": "ukp-008-2",
+          "text": "Permanece em vigor sem exceção"
+        },
+        {
+          "id": "ukp-008-3",
+          "text": "Somente o Rei pode atacar um portal de evento"
+        },
+        {
+          "id": "ukp-008-4",
+          "text": "É substituída por uma regra de 50% de poder"
+        }
+      ],
+      "correctOptionId": "ukp-008-1",
+      "explanation": "A seção 1.3 suspende a proteção de portais de eventos durante KvK. Ela não elimina de forma geral as proteções separadas da seção 1.2 nem anula a proibição local de ataques internos do K344."
+    },
+    {
+      "id": "ukp-009",
+      "topic": "ukp",
+      "type": "single-choice",
+      "source": {
+        "document": "ukp",
+        "section": "1.3"
+      },
+      "prompt": "Qual evento provoca a suspensão da proteção do UKP para portais de eventos?",
+      "options": [
+        {
+          "id": "ukp-009-1",
+          "text": "Qualquer reinício diário"
+        },
+        {
+          "id": "ukp-009-2",
+          "text": "Clash of Kingdoms (KvK)"
+        },
+        {
+          "id": "ukp-009-3",
+          "text": "Qualquer evento PvP oficial"
+        },
+        {
+          "id": "ukp-009-4",
+          "text": "Somente Clash of Thrones"
+        }
+      ],
+      "correctOptionId": "ukp-009-2",
+      "explanation": "A alteração do UKP menciona KvK especificamente. Um reinício diário ou outro evento não suspende por si só essa proteção entre reinos."
+    },
+    {
+      "id": "ukp-010",
+      "topic": "ukp",
+      "type": "single-choice",
+      "source": {
+        "document": "ukp",
+        "section": "1.4"
+      },
+      "prompt": "O que deve ser feito quando ocorre uma violação do UKP?",
+      "options": [
+        {
+          "id": "ukp-010-1",
+          "text": "Esperar o próximo KvK para relatá-la"
+        },
+        {
+          "id": "ukp-010-2",
+          "text": "Apresentá-la automaticamente ao Tribunal do K344"
+        },
+        {
+          "id": "ukp-010-3",
+          "text": "Relatá-la imediatamente aos Reis"
+        },
+        {
+          "id": "ukp-010-4",
+          "text": "Não fazer nada se o jogador já deixou a área"
+        }
+      ],
+      "correctOptionId": "ukp-010-3",
+      "explanation": "O UKP exige que as violações sejam relatadas imediatamente aos Reis."
+    },
+    {
+      "id": "ukp-011",
+      "topic": "ukp",
+      "type": "single-choice",
+      "source": {
+        "document": "ukp",
+        "section": "1.4"
+      },
+      "prompt": "O que o UKP exige que o clã infrator pague como compensação por uma violação?",
+      "options": [
+        {
+          "id": "ukp-011-1",
+          "text": "Um valor fixo de prata"
+        },
+        {
+          "id": "ukp-011-2",
+          "text": "A mesma compensação concedida pelo Tribunal do K344"
+        },
+        {
+          "id": "ukp-011-3",
+          "text": "Uma taxa do Tribunal de 10%"
+        },
+        {
+          "id": "ukp-011-4",
+          "text": "O UKP não exige compensação do clã infrator"
+        }
+      ],
+      "correctOptionId": "ukp-011-4",
+      "explanation": "Em vez de exigir compensação do clã infrator, a seção 1.4 permite que o reino afetado retalie."
+    },
+    {
+      "id": "ukp-012",
+      "topic": "ukp",
+      "type": "single-choice",
+      "source": {
+        "document": "ukp",
+        "section": "1.4"
+      },
+      "prompt": "Qual parte pode retaliar segundo o UKP quando ocorre uma violação?",
+      "options": [
+        {
+          "id": "ukp-012-1",
+          "text": "O reino afetado"
+        },
+        {
+          "id": "ukp-012-2",
+          "text": "Qualquer reino sem relação com o incidente"
+        },
+        {
+          "id": "ukp-012-3",
+          "text": "Somente o clã infrator"
+        },
+        {
+          "id": "ukp-012-4",
+          "text": "Somente jogadores individuais que sejam senadores"
+        }
+      ],
+      "correctOptionId": "ukp-012-1",
+      "explanation": "A seção 1.4 prevê retaliação do reino afetado contra o clã infrator."
+    },
+    {
+      "id": "ukp-013",
+      "topic": "ukp",
+      "type": "single-choice",
+      "source": {
+        "document": "ukp",
+        "section": "1.4–1.5"
+      },
+      "prompt": "Um clã viola o UKP. Quem é o alvo da retaliação permitida pelo pacto?",
+      "options": [
+        {
+          "id": "ukp-013-1",
+          "text": "Automaticamente todos os clãs do reino infrator"
+        },
+        {
+          "id": "ukp-013-2",
+          "text": "O clã infrator"
+        },
+        {
+          "id": "ukp-013-3",
+          "text": "Todos os reinos mencionados no pacto"
+        },
+        {
+          "id": "ukp-013-4",
+          "text": "Somente os clãs do próprio reino afetado"
+        }
+      ],
+      "correctOptionId": "ukp-013-2",
+      "explanation": "O UKP direciona a retaliação contra o clã infrator, não contra todos os clãs de seu reino."
+    },
+    {
+      "id": "ukp-014",
+      "topic": "ukp",
+      "type": "single-choice",
+      "source": {
+        "document": "ukp",
+        "section": "1.5"
+      },
+      "prompt": "Como é determinada a duração de um período de retaliação do UKP?",
+      "options": [
+        {
+          "id": "ukp-014-1",
+          "text": "Sempre dura exatamente 24 horas"
+        },
+        {
+          "id": "ukp-014-2",
+          "text": "O jogador atacado define sozinho"
+        },
+        {
+          "id": "ukp-014-3",
+          "text": "Ambos os Reis definem de acordo com a violação"
+        },
+        {
+          "id": "ukp-014-4",
+          "text": "Deve durar até o próximo Clash of Thrones"
+        }
+      ],
+      "correctOptionId": "ukp-014-3",
+      "explanation": "Ambos os Reis determinam o período de retaliação proporcionalmente à violação; o pacto não estabelece uma duração universal fixa."
+    },
+    {
+      "id": "ukp-015",
+      "topic": "ukp",
+      "type": "single-choice",
+      "source": {
+        "document": "ukp",
+        "section": "1.5"
+      },
+      "prompt": "Outros clãs podem fornecer apoio defensivo ao clã infrator durante o período de retaliação acordado segundo o UKP?",
+      "options": [
+        {
+          "id": "ukp-015-1",
+          "text": "Sim, sem restrições"
+        },
+        {
+          "id": "ukp-015-2",
+          "text": "Sim, se o clã defensor tiver menor poder"
+        },
+        {
+          "id": "ukp-015-3",
+          "text": "Sim, se o apoio for fornecido somente durante um evento"
+        },
+        {
+          "id": "ukp-015-4",
+          "text": "Não, o apoio defensivo de outros clãs não é permitido durante esse período"
+        }
+      ],
+      "correctOptionId": "ukp-015-4",
+      "explanation": "A seção 1.5 proíbe apoio defensivo de outros clãs durante o período acordado por ambos os Reis."
+    }
+  ]
+}
