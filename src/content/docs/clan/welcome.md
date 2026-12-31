@@ -40,6 +40,8 @@ Please read the following read-only in-game chat:
 Then contact any C2i Superior to complete the C2i RoE Certification, which
 includes questions about both the RoE and the UKP.
 
+Access the [RoE and UKP assessment](../../learning/roe-ukp-certification/) to prepare and take the exam. Share your result with a C2i Superior for verification.
+
 ## 3. Clan Description
 
 The Clan Description contains important information about C2i,

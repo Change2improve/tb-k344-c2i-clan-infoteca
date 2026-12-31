@@ -36,6 +36,8 @@ Veuillez également consulter le chat en lecture seule suivant, dans le jeu :
 
 Contactez ensuite un Supérieur de C2i pour obtenir la certification RoE de C2i, qui comprend des questions sur les RoE et l’UKP.
 
+Accédez à l’[évaluation RoE et UKP](../../learning/roe-ukp-certification/) pour vous préparer et passer l’examen. Partagez votre résultat avec un Supérieur de C2i pour vérification.
+
 ## 3. Description du clan
 
 La description du clan contient des informations importantes sur C2i, nos alliances, nos responsabilités et nos valeurs.

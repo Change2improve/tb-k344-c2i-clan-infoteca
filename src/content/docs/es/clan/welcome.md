@@ -41,6 +41,8 @@ A continuación, ponte en contacto con cualquier Superior de C2i para
 completar la certificación RoE de C2i, que incluye preguntas tanto sobre las
 RoE como sobre el UKP.
 
+Accede a la [evaluación RoE y UKP](../../learning/roe-ukp-certification/) para prepararte y realizar el examen. Comparte el resultado con un Superior de C2i para su verificación.
+
 ## 3. Descripción del clan
 
 La descripción del clan contiene información importante sobre C2i,

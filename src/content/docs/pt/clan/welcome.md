@@ -36,6 +36,8 @@ Consulte também o seguinte chat de somente leitura dentro do jogo:
 
 Em seguida, entre em contato com qualquer Superior do C2i para concluir a certificação RoE do C2i, que inclui perguntas tanto sobre as RoE quanto sobre o UKP.
 
+Acesse a [avaliação RoE e UKP](../../learning/roe-ukp-certification/) para se preparar e fazer o exame. Compartilhe o resultado com um Superior do C2i para verificação.
+
 ## 3. Descrição do clã
 
 A descrição do clã contém informações importantes sobre o C2i, nossas alianças, responsabilidades e valores.

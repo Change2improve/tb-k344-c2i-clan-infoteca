@@ -95,6 +95,13 @@ export default defineConfig({
             { slug: 'tools/roe-calculator' },
           ],
         },
+        {
+          label: 'Learning & Certification',
+          translations: { es: 'Aprendizaje y certificación', 'pt-BR': 'Aprendizado e certificação', fr: 'Apprentissage et certification' },
+          items: [
+            { slug: 'learning/roe-ukp-certification' },
+          ],
+        },
         { slug: 'changelog' },
       ],
     }),
