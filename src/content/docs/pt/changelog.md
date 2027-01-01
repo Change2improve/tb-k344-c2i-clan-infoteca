@@ -5,6 +5,14 @@ description: Consulte as novidades e o histórico de versões da Infoteca C2i.
 
 Descubra as novidades da Infoteca, incluindo alterações na documentação do clã e do reino, novas ferramentas e melhorias no site. As atualizações são apresentadas da mais recente à mais antiga.
 
+## Versão 0.4.1 — 1 de janeiro de 2027
+
+### Guia do evento Dark Omens
+
+- Nova seção de eventos do jogo e [guia de Dark Omens](../events/dark-omens/) em inglês, espanhol, português e francês.
+- Linha do tempo e tabela das sete fases de contribuição de essência, com horas relativas e durações.
+- Informações sobre participação, produção, invocação, defesa, fadiga, recompensas e recomendações.
+
 ## Versão 0.4.0 — 31 de dezembro de 2026
 
 ### Aprendizado e certificação

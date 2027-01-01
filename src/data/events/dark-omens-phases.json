@@ -1,0 +1,12 @@
+{
+  "durationHours": 48,
+  "phases": [
+    { "number": 1, "startHour": 0, "endHour": 1 },
+    { "number": 2, "startHour": 8, "endHour": 9 },
+    { "number": 3, "startHour": 16, "endHour": 17 },
+    { "number": 4, "startHour": 22, "endHour": 25 },
+    { "number": 5, "startHour": 32, "endHour": 33 },
+    { "number": 6, "startHour": 40, "endHour": 41 },
+    { "number": 7, "startHour": 46, "endHour": 48 }
+  ]
+}

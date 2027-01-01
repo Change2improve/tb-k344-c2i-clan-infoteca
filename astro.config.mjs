@@ -89,6 +89,13 @@ export default defineConfig({
           ],
         },
         {
+          label: 'Game Events',
+          translations: { es: 'Eventos de juego', 'pt-BR': 'Eventos do jogo', fr: 'Événements du jeu' },
+          items: [
+            { slug: 'events/dark-omens' },
+          ],
+        },
+        {
           label: 'Tools & Calculators',
           translations: { es: 'Herramientas y calculadoras', 'pt-BR': 'Ferramentas e calculadoras', fr: 'Outils et calculateurs' },
           items: [

@@ -5,6 +5,14 @@ description: Discover the latest updates and release history of C2i Clan Infotec
 
 Discover what is new in Infoteca, including changes to clan and kingdom documentation, new tools and improvements to the website. Updates are listed from newest to oldest.
 
+## Version 0.4.1 — January 1, 2027
+
+### Dark Omens event guide
+
+- New Game Events section and [Dark Omens guide](../events/dark-omens/) in English, Spanish, Portuguese and French.
+- Timeline and schedule of the seven essence contribution phases, with relative hours and durations.
+- Coverage of participation, production, summoning, defense, fatigue, rewards and recommendations.
+
 ## Version 0.4.0 — December 31, 2026
 
 ### Learning & Certification
