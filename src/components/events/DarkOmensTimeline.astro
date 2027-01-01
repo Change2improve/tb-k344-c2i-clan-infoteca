@@ -1,0 +1,65 @@
+---
+import schedule from '../../data/events/dark-omens-phases.json';
+type Lang = 'en' | 'es' | 'pt' | 'fr';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const labels = {
+  en: { title: 'Essence contribution windows', day1:'Day 1', day2:'Day 2', start:'Start', reset:'Daily reset', end:'End', ordinary:'Regular phases', extended:'Phases 4 and 7', open:'Contributions enabled', closed:'Contributions disabled', phase:'Phase', from:'From', to:'To', duration:'Duration', note:'Hours are relative to the event start. Schedule transcribed from the guide; confirm the actual times in the production tab.' },
+  es: { title: 'Ventanas de aportación de esencia', day1:'Día 1', day2:'Día 2', start:'Inicio', reset:'Reinicio diario', end:'Fin', ordinary:'Fases ordinarias', extended:'Fases 4 y 7', open:'Aportaciones habilitadas', closed:'Aportaciones deshabilitadas', phase:'Fase', from:'Desde', to:'Hasta', duration:'Duración', note:'Horas relativas al inicio del evento. Horario transcrito de la guía; confirma los horarios reales en la pestaña de producción.' },
+  pt: { title: 'Janelas de contribuição de essência', day1:'Dia 1', day2:'Dia 2', start:'Início', reset:'Reinício diário', end:'Fim', ordinary:'Fases regulares', extended:'Fases 4 e 7', open:'Contribuições habilitadas', closed:'Contribuições desabilitadas', phase:'Fase', from:'De', to:'Até', duration:'Duração', note:'Horas relativas ao início do evento. Horário transcrito do guia; confirme os horários reais na aba de produção.' },
+  fr: { title: 'Créneaux d’apport d’essence', day1:'Jour 1', day2:'Jour 2', start:'Début', reset:'Réinitialisation quotidienne', end:'Fin', ordinary:'Phases ordinaires', extended:'Phases 4 et 7', open:'Apports autorisés', closed:'Apports désactivés', phase:'Phase', from:'De', to:'À', duration:'Durée', note:'Heures relatives au début de l’événement. Horaires transcrits du guide ; confirmez les horaires réels dans l’onglet de production.' },
+}[lang];
+const pct = (hours: number) => 100 * hours / schedule.durationHours;
+const open = schedule.phases.reduce((sum,p) => sum + p.endHour - p.startHour, 0);
+const extended = (number: number) => number === 4 || number === 7;
+const ticks = [0,8,16,24,32,40,48];
+---
+<figure class="do-timeline not-content">
+  <figcaption>{labels.title}</figcaption>
+  <div class="days" aria-hidden="true"><span>{labels.day1}</span><span>{labels.day2}</span></div>
+  <div class="plot" aria-hidden="true">
+    <div class="axis"></div>
+    {ticks.map(tick => <div class:list={['tick', tick===24 && 'reset']} style={`left:${pct(tick)}%`}></div>)}
+    {schedule.phases.map(p => <div class:list={['phase', extended(p.number)&&'extended']} style={`left:${pct(p.startHour)}%;width:${pct(p.endHour-p.startHour)}%`}><span>{p.number}</span></div>)}
+    {ticks.map(tick => <span class:list={['tick-label',tick===0&&'first',tick===48&&'last']} style={`left:${pct(tick)}%`}>{tick} h</span>)}
+  </div>
+  <div class="milestones" aria-hidden="true"><span>{labels.start}</span><span>{labels.reset}</span><span>{labels.end}</span></div>
+  <div class="legend"><span><i></i>{labels.ordinary}</span><span><i class="extended"></i>{labels.extended}</span></div>
+  <div class="totals">
+    <div style={`--share:${pct(open)}%`}><strong>{open} h</strong><small>{labels.open}</small></div>
+    <div><strong>{schedule.durationHours-open} h</strong><small>{labels.closed}</small></div>
+    <div class="total-bar" aria-hidden="true"><span style={`width:${pct(open)}%`}></span></div>
+  </div>
+  <table>
+    <thead><tr><th scope="col">{labels.phase}</th><th scope="col">{labels.from}</th><th scope="col">{labels.to}</th><th scope="col">{labels.duration}</th></tr></thead>
+    <tbody>{schedule.phases.map(p=><tr class:list={[extended(p.number)&&'major']}><th scope="row">{p.number}</th><td>+{p.startHour} h</td><td>+{p.endHour} h</td><td>{p.endHour-p.startHour} h</td></tr>)}</tbody>
+  </table>
+  <p class="note">{labels.note}</p>
+</figure>
+<style>
+  .do-timeline { --regular:#3167cf; --extended:#d97716; border:1px solid var(--sl-color-gray-5); border-radius:.75rem; padding:1rem; margin-block:1.5rem; background:var(--sl-color-bg); }
+  figcaption { font-size:1.1rem; font-weight:650; }
+  .days { display:grid; grid-template-columns:1fr 1fr; text-align:center; font-weight:650; margin:1.15rem 0 0; }
+  .plot { position:relative; height:7.6rem; margin:0 .45rem; }
+  .axis { position:absolute; left:0; right:0; top:2rem; height:2.4rem; border-radius:.2rem; background:var(--sl-color-gray-6); }
+  .tick { position:absolute; top:.4rem; height:4.7rem; border-left:1px dashed var(--sl-color-gray-4); }
+  .tick.reset { border-left:2px dashed var(--sl-color-gray-2); z-index:2; }
+  .phase { position:absolute; top:2rem; height:2.4rem; background:var(--regular); border-radius:.1rem; }
+  .phase.extended, .legend .extended { background:var(--extended); }
+  .phase span { position:absolute; left:50%; transform:translateX(-50%); top:-1.6rem; font-size:.9rem; font-weight:700; color:var(--sl-color-white); }
+  .tick-label { position:absolute; top:5.25rem; transform:translateX(-50%); font-size:.75rem; white-space:nowrap; }
+  .tick-label.first { transform:none; } .tick-label.last { transform:translateX(-100%); }
+  .milestones { display:grid; grid-template-columns:1fr 1fr 1fr; font-size:.75rem; margin-top:-1.1rem; }
+  .milestones span:nth-child(2){ text-align:center; } .milestones span:last-child{text-align:right;}
+  .legend { display:flex; flex-wrap:wrap; gap:.6rem 1rem; font-size:.8rem; color:var(--sl-color-gray-2); margin:1rem 0; }
+  .legend span { display:flex; align-items:center; gap:.4rem; }
+  .legend i { width:.7rem; height:.7rem; display:inline-block; border-radius:50%; background:var(--regular); }
+  .totals { display:grid; grid-template-columns:1fr 1fr; gap:.35rem 1rem; padding:1rem 0; border-top:1px solid var(--sl-color-gray-5); }
+  .totals strong { font-size:1.15rem; display:block; } .totals small { color:var(--sl-color-gray-3); font-size:.78rem; }
+  .total-bar { grid-column:1/-1; height:.6rem; background:var(--sl-color-gray-5); border-radius:1rem; overflow:hidden; }
+  .total-bar span { display:block; height:100%; background:var(--regular); }
+  table { width:100%; border-collapse:collapse; font-size:.85rem; text-align:right; }
+  th,td { padding:.35rem .45rem; border-bottom:1px solid var(--sl-color-gray-5); }
+  th:first-child { text-align:left; } .major { font-weight:650; }
+  .note { margin:.8rem 0 0; font-size:.8rem; color:var(--sl-color-gray-3); }
+</style>

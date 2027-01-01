@@ -5,6 +5,14 @@ description: Découvrez les dernières nouveautés et l’historique des version
 
 Découvrez les nouveautés d’Infoteca, notamment les modifications de la documentation du clan et du royaume, les nouveaux outils et les améliorations du site. Les mises à jour sont présentées de la plus récente à la plus ancienne.
 
+## Version 0.4.1 — 1er janvier 2027
+
+### Guide de l’événement Dark Omens
+
+- Nouvelle rubrique des événements du jeu et [guide de Dark Omens](../events/dark-omens/) en anglais, espagnol, portugais et français.
+- Frise chronologique et tableau des sept phases d’apport d’essence, avec heures relatives et durées.
+- Informations sur la participation, la production, l’invocation, la défense, la fatigue, les récompenses et les recommandations.
+
 ## Version 0.4.0 — 31 décembre 2026
 
 ### Apprentissage et certification
